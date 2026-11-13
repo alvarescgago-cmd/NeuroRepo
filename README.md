@@ -1,6 +1,6 @@
 # Neurología · Preguntas tipo test
 
-Banco interactivo de 340 preguntas tipo test de Neurología (24 temas: T01–T23 + anexo T17), con respuesta y explicación.
+Banco interactivo de 700 preguntas tipo test de Neurología (23 temas), con respuesta y explicación.
 
 - **Modo aleatorio:** 25 preguntas al azar de todo el temario.
 - **Modo por tema:** todas las preguntas de un tema o de un bloque completo (opción de barajar el orden).
