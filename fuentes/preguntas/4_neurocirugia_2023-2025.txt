@@ -1,0 +1,831 @@
+########## C23A ##########
+@@ C23A
+--- 2|C|ng
+Q Tras estudio radiológico se llega a diagnóstico de malformación AV con nidus cortical de 2 cm que drena a la vena de Labbé izquierda. Clasificación de Spetzler-Martin:
+O 0.
+O 1.
+O 2.
+O 3.
+E Tamaño menor de 3 cm = 1. Drenaje a la vena de Labbé (cortical, superficial) = 0. Localización: la vena de Labbé drena la corteza temporal, y la corteza temporal izquierda (hemisferio dominante, lenguaje) se considera elocuente = 1. Total: grado 2.
+--- 3|B|ng|rec
+Q Joven que esquiando sufre una caída importante, y que al acudir a urgencias refiere que fue un dolor de cabeza anterior a la caída lo que le hizo precipitarse. Analítica normal, TA 170/80, la exploración es normal, y se le realiza un TC cerebral que no muestra hallazgos relevantes. ¿Siguiente actitud?
+O La TC es normal, lo damos de alta.
+O Realizar una punción lumbar.
+O Una RM craneal.
+O Repetir la TC en 24 horas.
+E Una cefalea brusca e intensa, lo bastante como para provocar la caída, con HTA, hace sospechar una HSA (o una cefalea centinela). Si la TC es normal hay que hacer una punción lumbar (xantocromía, hematíes) y, si es positiva, un estudio vascular. Dar el alta sin descartar la HSA es un error grave.
+W En el original las opciones C y D aparecían con interrogantes ("RMN craneal (?)", "Otra prueba (?)"); la D se ha concretado.
+--- 4|B|of
+Q Clasificación de Simpson: meningioma extraído junto con la duramadre a la que está adherido.
+O Grado 0.
+O Grado 1.
+O Grado 2.
+O Grado 3.
+E Grados de Simpson. I: resección completa incluyendo la duramadre de implantación y el hueso afectado. II: resección completa con coagulación de la implantación dural. III: resección completa sin resecar ni coagular la duramadre. IV: resección subtotal. V: descompresión o biopsia. Extirpar el meningioma junto con la duramadre adherida es un grado I.
+--- 5|D|ng
+Q Son indicación de radiocirugía, excepto:
+O Meningiomas.
+O MAV cerebrales.
+O Neurinomas del acústico.
+O Aneurismas cerebrales.
+E La radiocirugía (Gamma Knife, LINAC) está indicada en MAV pequeñas, schwannomas vestibulares, meningiomas, metástasis y neuralgia del trigémino, entre otros. Los aneurismas NO se tratan con radiocirugía: se tratan con clipaje quirúrgico o con terapia endovascular.
+W La plantilla de esta convocatoria (imagen borrosa) parece marcar la A, pero la negrita del original y la clínica señalan la D, y en el resto de convocatorias la clave es D.
+--- 8|A|co
+Q Tras un TCE, un individuo queda en estado de dependencia para las actividades básicas. Podríamos hacer una valoración de:
+O 3 en la escala GOS.
+O 4 en la escala GOS.
+O 10 en la escala de Glasgow (GCS).
+O 12 en la escala de Glasgow (GCS).
+E Glasgow Outcome Scale (GOS): 1 muerte, 2 estado vegetativo, 3 discapacidad grave (consciente pero dependiente de otros para la vida diaria), 4 discapacidad moderada (independiente, con secuelas), 5 buena recuperación. La GCS mide el nivel de conciencia, no el resultado funcional.
+W La plantilla de 2023 (borrosa) parecía marcar la B, pero la plantilla oficial de 2024-25 corrige esta misma pregunta como GOS 3, que es lo que corresponde a la escala. Se ha unificado en GOS 3.
+--- 9|D|ng
+Q Apoplejía hipofisaria:
+O Puede verse en craneofaringioma.
+O Suele cursar con alteraciones visuales, cefalea y disminución del nivel de conciencia.
+O Requiere tratamiento médico urgente.
+O Todas son correctas.
+E La apoplejía hipofisaria es un infarto o una hemorragia de una lesión selar (casi siempre un adenoma; también descrita en otras, como el craneofaringioma). Produce cefalea brusca e intensa, alteraciones visuales u oftalmoplejía, disminución de la conciencia e insuficiencia suprarrenal aguda. Requiere corticoides IV urgentes y, según el caso, descompresión quirúrgica.
+--- 10|A|of
+Q Quiste coloide:
+O Puede cursar asintomático.
+O La hidrocefalia aparece siempre.
+O Se localiza en el III ventrículo a nivel del acueducto de Silvio.
+O Por su agresividad se requiere RT como tratamiento adyuvante.
+E El quiste coloide es una lesión benigna del techo del III ventrículo, a la altura del agujero de Monro (no del acueducto). Puede ser asintomático o producir una hidrocefalia obstructiva intermitente (cefalea postural, riesgo de muerte súbita). Su tratamiento es quirúrgico (endoscópico o microquirúrgico), sin radioterapia.
+--- 12|D|ng
+Q Dilatación triventricular en un niño con hidrocefalia (estenosis del acueducto). Tratamiento:
+O Ventriculostomía endoscópica.
+O Derivación ventrículo-peritoneal.
+O Drenaje lumbar externo.
+O a y b correctas.
+E @C22-12
+--- 14|D|ng
+Q Paciente que presenta lumbociática por una hernia que afecta a la raíz S1. ¿Qué es más probable?
+O Reflejo rotuliano exaltado.
+O Reflejo rotuliano abolido.
+O Debilidad de la flexión dorsal del pie.
+O Debilidad de la flexión plantar del pie.
+E La raíz S1 (hernia L5-S1) produce debilidad para la flexión plantar (dificultad para andar de puntillas), aquíleo disminuido o abolido e hipoestesia en el borde externo y la planta del pie. El rotuliano depende de L4 y la dorsiflexión del pie de L5.
+W En el original las opciones C y D decían "Reflejo flexión dorsal/plantar del pie"; se refieren a la fuerza de esos movimientos.
+--- 18|B|ng
+Q La causa más frecuente de hematoma subdural se debe a la rotura de:
+O Arteria meníngea media.
+O Venas comunicantes entre corteza cerebral y duramadre.
+O Seno longitudinal.
+O Ninguna de las anteriores.
+E @C18-54
+--- 21|A|ng
+Q La tríada de Hakim-Adams se caracteriza por:
+O Demencia, incontinencia urinaria y alteraciones de la marcha.
+O Demencia, incontinencia urinaria y un índice de Evans menor a 0,3.
+O Demencia, alteraciones de la marcha y un índice de Evans de al menos 0,3.
+O Incontinencia urinaria, alteraciones de la marcha y un índice de Evans de al menos 0,3.
+E La tríada de Hakim-Adams de la hidrocefalia normotensiva es clínica: alteración de la marcha (apráxica o "magnética", suele ser lo primero), deterioro cognitivo de perfil subcortical e incontinencia urinaria. El índice de Evans mayor de 0,3 es un criterio de imagen (ventriculomegalia), no forma parte de la tríada.
+--- 22|D|of
+Q Paciente con TAC compatible con MAV. ¿Qué prueba se haría?
+O Angio-TC.
+O Angio-RM.
+O Arteriografía.
+O Son ciertas b y c.
+E Tras una TC compatible con MAV, el estudio se completa con angio-RM y, sobre todo, con arteriografía. La arteriografía es la prueba de referencia e imprescindible para planificar el tratamiento: muestra las aferencias, el nidus, el drenaje venoso y los aneurismas asociados.
+--- 26|B|ng
+Q Respecto a las metástasis dentro del SNC, señale la FALSA:
+O La mayoría de las metástasis únicas se localizan en los hemisferios cerebrales.
+O Las metástasis múltiples invalidan la cirugía.
+O La de pulmón es la más frecuente.
+O En primarios diagnosticados, tienen mayor probabilidad los de testículo.
+E Que haya varias metástasis no contraindica por sí solo la cirugía: se puede resecar una lesión dominante sintomática o hasta 2-3 accesibles, y también se usa la radiocirugía. Las metástasis se localizan sobre todo en los hemisferios (unión córtico-subcortical, territorio de la ACM), el pulmón es el primario más frecuente, y melanoma y tumores germinales testiculares (coriocarcinoma) tienen gran tendencia a metastatizar en el cerebro.
+W En el modelo Tipo 1 el enunciado no indicaba "FALSA", pero sí en la misma pregunta del modelo Tipo 2; la clave (B) solo tiene sentido así.
+--- 33|B|of
+Q Causa más frecuente de hemorragia subaracnoidea entre las siguientes:
+O Glioblastoma.
+O HTA.
+O Metástasis por melanoma.
+O Hemangioblastoma.
+E Entre las opciones (no figuran ni el traumatismo ni el aneurisma), la clave señala la HTA. La hemorragia hipertensiva es la causa más frecuente de hemorragia intracraneal espontánea no traumática y puede abrirse al espacio subaracnoideo o a los ventrículos. Los tumores (glioblastoma, metástasis de melanoma, hemangioblastoma) sangran con mucha menos frecuencia.
+W Recuerde: la causa más frecuente de HSA es el traumatismo, y la de la HSA espontánea, el aneurisma.
+--- 35|D|ng
+Q Son indicaciones de radiocirugía, excepto:
+O Meningiomas.
+O MAV cerebrales.
+O Neurinomas del acústico.
+O Aneurismas cerebrales.
+E @C23A-5
+--- 36|C|of
+Q Entre las secuelas del TCE encontramos:
+O Hematoma subdural crónico.
+O Fracturas evolutivas.
+O Calcificación del codo.
+O Todas.
+E @C22-36
+W La clave oficial (2023 y 2024-25) solo acepta la calcificación del codo (osificación heterotópica). El hematoma subdural crónico y la fractura evolutiva son también complicaciones tardías del TCE, pero la asignatura no los cuenta como secuelas en esta pregunta.
+--- 37|D|ng
+Q La fractura evolutiva:
+O Es una secuela poco frecuente.
+O Se conoce como fractura en pelota de ping-pong.
+O Con el tiempo se cierra sola.
+O Se produce por la interposición de tejido blando entre el hueso.
+E La fractura evolutiva o creciente (growing skull fracture) aparece en lactantes y niños pequeños: una fractura con desgarro dural por la que se hernian la aracnoides o el parénquima (quiste leptomeníngeo). Ese tejido se interpone entre los bordes óseos, impide la consolidación y la fractura se ensancha. Requiere cirugía (reparación dural y craneoplastia). La fractura "en pelota de ping-pong" es el hundimiento sin rotura del cráneo del lactante.
+W La clave da como correcta el mecanismo (D). Es además una complicación poco frecuente (menos del 1% de las fracturas craneales infantiles), por lo que la opción A también podría defenderse. En el original decía "intersección" (por "interposición").
+--- 38|C|ng
+Q En la etiología de los hematomas espinales se encuentran todos, menos:
+O Anticoagulación.
+O Discrasias sanguíneas.
+O Déficit de vitamina D.
+O Consumo de cocaína.
+E Causas de hematoma espinal (sobre todo epidural): anticoagulación (la más frecuente), coagulopatías y discrasias, malformaciones vasculares, traumatismos, procedimientos (punción o anestesia epidural) y cocaína (HTA, vasculopatía). El déficit de vitamina D no produce sangrados; sí los producen los de vitamina C y K.
+--- 39|B|of
+Q ¿Cuál no es un tratamiento quirúrgico de la epilepsia?
+O Amigdalohipocampectomía.
+O Estimulación cerebral profunda.
+O Corticectomía.
+O Callosotomía.
+E Cirugía de la epilepsia: resectiva (lobectomía temporal anterior, amigdalohipocampectomía selectiva, lesionectomía o corticectomía), de desconexión (callosotomía, hemisferotomía) y paliativa o de neuromodulación (estimulación del nervio vago). La clave de la asignatura no incluye la estimulación cerebral profunda entre los tratamientos quirúrgicos de la epilepsia.
+W La estimulación cerebral profunda del núcleo anterior del tálamo está aprobada para la epilepsia focal refractaria. La clave oficial (2023, ambos modelos) la considera la opción que "no es" tratamiento.
+--- U1|B|ng|rec
+Q Niño con TCE en cuya TC aparece una lesión hiperdensa biconvexa. Se trata de:
+O Hematoma subdural agudo.
+O Hematoma epidural.
+O Higroma subdural.
+O Contusión cerebral.
+E @C22-17
+W Reconstruida: en el original venía sin numerar y con la respuesta ya escrita. El enunciado decía "hiperintensa"; se ha corregido a "hiperdensa".
+--- U2|C|ng|rec
+Q Acude a la consulta de neurocirugía un niño con un pico a nivel frontal y un cierre de la sutura metópica. Se trata de:
+O Escafocefalia.
+O Braquicefalia.
+O Trigonocefalia.
+O Plagiocefalia.
+E La sinostosis de la sutura metópica produce trigonocefalia: frente triangular en quilla, con una cresta media palpable, e hipotelorismo.
+W Reconstruida: en el original venía sin numerar y con la respuesta ya escrita.
+
+########## C23B ##########
+@@ C23B
+--- 1|C|ng
+Q El neurinoma del acústico. Señale la FALSA:
+O Afecta al nervio vestibular.
+O En la NF2 se asocian a meningiomas.
+O Son bilaterales en la NF1.
+O Puede cursar con hidrocefalia.
+E El neurinoma del acústico es un schwannoma vestibular. Los schwannomas vestibulares BILATERALES son el criterio diagnóstico de la NF2 (no de la NF1), que asocia además meningiomas y ependimomas. Los de gran tamaño pueden comprimir el IV ventrículo y producir hidrocefalia.
+--- 2|D|ng|rec
+Q Respecto a la médula anclada:
+O Solo se manifiesta en la infancia; no existe en el adulto.
+O El cono medular se sitúa en posición normal (L1-L2).
+O El tratamiento de elección del paciente sintomático es conservador.
+O La pérdida del control de esfínteres es una manifestación frecuente.
+E En la médula anclada el cono medular está bajo (por debajo de L2) y fijado por un filum engrosado, un lipoma o un disrafismo, lo que tracciona la médula. Produce dolor lumbar o en las piernas, déficit motor y sensitivo progresivo, deformidades del pie, escoliosis y alteración de esfínteres (vejiga neurógena). Puede manifestarse en niños y en adultos, y en los pacientes sintomáticos se trata con cirugía (desanclaje).
+W Reconstruida: en el original las opciones A-C estaban vacías y la D cortada ("La pérdida del control de esfínteres…").
+--- 3|B|ng
+Q Causa más frecuente de hemorragia subaracnoidea entre las siguientes:
+O Glioblastoma.
+O HTA.
+O Metástasis por melanoma.
+O Hemangioblastoma.
+E @C23A-33
+W En el original las letras eran E-H.
+--- 5|D|ng
+Q Son indicaciones de radiocirugía, excepto:
+O Meningiomas.
+O MAV cerebrales.
+O Neurinomas del acústico.
+O Aneurismas cerebrales.
+E @C23A-5
+--- 6|C|ng
+Q Entre las secuelas del TCE encontramos:
+O Hematoma subdural crónico.
+O Fracturas evolutivas.
+O Calcificación del codo.
+O Todas.
+E @C22-36
+W La clave oficial (2023 y 2024-25) solo acepta la calcificación del codo (osificación heterotópica). En el original las letras eran E-H.
+--- 7|D|ng
+Q Las fracturas evolutivas. Señale la VERDADERA:
+O Es una secuela poco frecuente.
+O Se conoce como fractura en pelota de ping-pong.
+O Con el tiempo se cierra sola.
+O Se producen por la interposición de tejido blando entre el hueso.
+E @C23A-37
+--- 8|C|ng
+Q En la etiología de los hematomas espinales se encuentran todos, menos:
+O Anticoagulación.
+O Discrasias sanguíneas.
+O Déficit de vitamina D.
+O Consumo de cocaína.
+E @C23A-38
+W En el original las letras eran E-H.
+--- 9|B|ng
+Q ¿Cuál no es un tratamiento quirúrgico de la epilepsia?
+O Amigdalohipocampectomía.
+O Estimulación cerebral profunda.
+O Corticectomía.
+O Callosotomía.
+E @C23A-39
+W La estimulación cerebral profunda del núcleo anterior del tálamo está aprobada para la epilepsia focal refractaria; la clave oficial la considera la opción que "no es" tratamiento. En el original las letras eran E-H.
+--- 11|A|ng
+Q La tríada de Hakim-Adams se caracteriza por:
+O Demencia, incontinencia urinaria y alteraciones de la marcha.
+O Demencia, incontinencia urinaria y un índice de Evans menor a 0,3.
+O Demencia, alteraciones de la marcha y un índice de Evans de al menos 0,3.
+O Incontinencia urinaria, alteraciones de la marcha y un índice de Evans de al menos 0,3.
+E @C23A-21
+--- 12|D|ng
+Q Paciente con TAC compatible con MAV. ¿Qué prueba se haría?
+O Angio-TC.
+O Angio-RM.
+O Arteriografía.
+O Son ciertas b y c.
+E @C23A-22
+--- 13|C|ng
+Q Tras estudio radiológico se llega a diagnóstico de malformación AV con nidus cortical de 2 cm que drena a la vena de Labbé izquierda. Clasificación de Spetzler-Martin:
+O 0.
+O 1.
+O 2.
+O 3.
+E @C23A-2
+--- 16|C|ng|rec
+Q Mujer de 55 años con dolor de cabeza brusco e intenso. ¿Qué lesión es la más probable?
+O Hematoma subdural.
+O Contusión de 3 mm.
+O Hemorragia subaracnoidea.
+O Infarto cerebral.
+E Una cefalea brusca e intensa (en trueno) es una hemorragia subaracnoidea, generalmente aneurismática, hasta que se demuestre lo contrario. Se estudia con TC urgente y, si es normal, con punción lumbar; después, con estudio vascular.
+W En el original el enunciado remitía a un caso anterior no conservado ("mujer de 55 años con dolor brusco de cabeza…"); la respuesta venía escrita.
+--- 18|A|of
+Q Quiste coloide:
+O Puede cursar asintomático.
+O La hidrocefalia aparece siempre.
+O Se localiza en el III ventrículo a nivel del acueducto de Silvio.
+O Por su agresividad se requiere RT como tratamiento adyuvante.
+E @C23A-10
+--- 21|B|ng|rec
+Q Señale la FALSA sobre los meningiomas:
+O Son más frecuentes en mujeres.
+O La mayoría se localizan en la convexidad y en la región parietal.
+O Se originan en las células meningoteliales de la aracnoides.
+O La NF2 predispone a meningiomas múltiples.
+E Los meningiomas se reparten entre la región parasagital y la hoz, la convexidad, la base del cráneo (ala del esfenoides, surco olfatorio, tubérculo selar), la fosa posterior y los ventrículos. No puede decirse que "la mayoría" sean de convexidad parietal. Son más frecuentes en mujeres, derivan de las células meningoteliales y se asocian a la NF2.
+W Reconstruida: en el original solo constaba "Falso sobre los meningiomas → la mayoría se localizan en la convexidad y parietales". Ojo: la convexidad es una de las localizaciones más frecuentes; lo falso es el "la mayoría".
+--- 22|B|ng
+Q La localización más frecuente del meningioma espinal es:
+O Cervical.
+O Dorsal.
+O Lumbar.
+O Sacra.
+E @C22-23
+--- 23|C|ng
+Q ¿Cuál de las siguientes no se debe a una craneosinostosis?
+O Kleeblattschädel.
+O Síndrome de Apert.
+O Síndrome de Dravet.
+O Síndrome de Crouzon.
+E Se asocian a craneosinostosis el Crouzon (disostosis craneofacial), el Apert (acrocefalosindactilia), el Pfeiffer, el Saethre-Chotzen y el Kleeblattschädel (cráneo en trébol, por pansinostosis). El síndrome de Dravet es una encefalopatía epiléptica por mutación de SCN1A, sin relación con las craneosinostosis.
+--- 25|B|ng|rec
+Q Paciente que presenta anestesia termoalgésica derecha desde C5 y hemiplejia izquierda. Posiblemente sea un:
+O Síndrome centromedular.
+O Síndrome de Brown-Séquard.
+O Síndrome medular anterior.
+O Síndrome de cordones posteriores.
+E Es una hemisección medular izquierda a nivel cervical (Brown-Séquard): parálisis y pérdida propioceptiva del mismo lado de la lesión (izquierda) y pérdida termoalgésica del lado contrario (derecha), por debajo de la lesión.
+W Reconstruida: en el original solo constaba la respuesta.
+--- 27|A|co
+Q Tras un TCE, el paciente necesita ayuda para la vida diaria:
+O 3 en la escala GOS.
+O 4 en la escala GOS.
+O 10 en la escala de Glasgow (GCS).
+O 12 en la escala de Glasgow (GCS).
+E @C23A-8
+W En el original de 2023 estaba marcada la B (GOS 4), pero la plantilla oficial de 2024-25 corrige esta misma pregunta como GOS 3, que es lo correcto según la escala (3 = discapacidad grave, dependiente). Se ha unificado en GOS 3.
+--- 28|B|ng
+Q Respecto a las metástasis del SNC, LA FALSA ES:
+O Mayoría en hemisferios cerebrales.
+O Si son múltiples invalidan la cirugía.
+O Pulmón más frecuente.
+O En primarios, de más probabilidad los testiculares.
+E @C23A-26
+--- 29|B|ng
+Q La causa más frecuente de hematoma subdural se debe a la rotura de:
+O Arteria meníngea media.
+O Venas comunicantes entre corteza cerebral y duramadre.
+O Seno longitudinal.
+O Ninguna de las anteriores.
+E @C18-54
+W En el original las letras eran E-H y había una línea suelta ("a. anticoagulante") que se ha eliminado.
+--- 30|B|ng|rec
+Q Hombre que se cae mientras esquía. Dolor de cabeza muy intenso. GCS 15. TA 170/90 mmHg. Sin focalidad neurológica. TC normal. ¿Cuál es la actitud ante este paciente?
+O Alta con analgesia.
+O Punción lumbar.
+O RM craneal.
+O Observación 24 horas y repetir la TC.
+E @C23A-3
+W Reconstruida: en el original solo constaba la respuesta.
+--- 31|C|ng
+Q Craneofaringiomas. ¿Cuál es la FALSA?
+O Presentan líquido viscoso como aceite de motor.
+O Pueden ser sólidos o quísticos.
+O Por su localización y las posibles secuelas, la radiocirugía es el tratamiento de elección.
+O Se originan de restos de la bolsa de Rathke.
+E El tratamiento de elección del craneofaringioma es la CIRUGÍA (resección lo más amplia posible respetando el hipotálamo), con radioterapia fraccionada o protonterapia para los restos. La radiocirugía tiene un papel limitado por la proximidad de la vía óptica. Las demás afirmaciones son correctas.
+W En el original las letras eran b-e.
+--- 33|B|ng
+Q Respecto a las MAV, señala la verdadera:
+O Las de grado 1 cursan con crisis epilépticas con más frecuencia que las demás.
+O La presencia de aneurismas asociados a MAV puede llegar al 20%.
+O La RM es la mejor prueba de cara al tratamiento.
+O Todas las opciones son falsas.
+E Entre el 10 y el 20% de las MAV (más en las series angiográficas) asocian aneurismas, de flujo en las arterias aferentes o intranidales, que aumentan el riesgo de hemorragia. Las de grado 1 no dan más crisis, y la mejor prueba para planificar el tratamiento es la arteriografía.
+W La plantilla de esta convocatoria (imagen borrosa) parece marcar la D, pero la negrita del original es la B y la B es correcta.
+--- 36|A|of
+Q De acuerdo con la ley de Monro-Kellie, es falso que:
+O A presiones bajas, la relación presión-volumen es 1/1.
+O A presiones altas, la eliminación de pequeñas cantidades de volumen de LCR desciende considerablemente la presión.
+O El aumento de presión surge cuando se agotan los mecanismos de compensación.
+O A presiones altas, el incremento de pequeñas cantidades de volumen de LCR puede llevar al éxitus.
+E A presiones bajas la relación presión-volumen no es 1/1: la compliance es alta y los aumentos de volumen apenas elevan la PIC. Cuando se agotan los mecanismos de compensación (desplazamiento de LCR y de sangre venosa), pequeños cambios de volumen producen grandes cambios de presión en ambos sentidos, y pueden causar herniación y muerte.
+--- 37|C|ng
+Q Hombre de 64 años con anticoagulación oral por cardiopatía acude a urgencias por cefalea tras haber sido atropellado. Presenta un Glasgow de 15, sin focalidad neurológica, y en el TC se ve una imagen hiperdensa de 2 mm en el hemisferio derecho frontal. Actitud a seguir:
+O Quitar anticoagulante y dar el alta.
+O Quitar anticoagulante y repetir TC.
+O Quitar anticoagulante, observación 24 horas y repetir TC.
+O Quitar anticoagulante y pedir RM.
+E En un paciente anticoagulado con un TCE y una pequeña lesión hemorrágica, aunque tenga GCS 15, se suspende la anticoagulación (valorando revertirla), se ingresa en observación 24 horas y se repite la TC para descartar que la lesión progrese, riesgo especialmente alto en anticoagulados.
+--- 38|D|ng
+Q Niño con dilatación triventricular debido a estenosis del acueducto de Silvio. ¿Qué tratamiento se haría?
+O Ventriculostomía endoscópica.
+O Derivación ventrículo-peritoneal.
+O Drenaje lumbar externo.
+O a y b son correctas.
+E @C22-12
+W En la transcripción la opción A figuraba como "drenaje ventricular externo", probablemente por error: en las demás convocatorias es "ventriculostomía endoscópica". El drenaje ventricular externo es solo una medida temporal; el tratamiento definitivo es la ventriculostomía o la DVP.
+--- 39|B|ng|rec
+P 38
+Q Respecto al caso anterior, ¿qué tipo de hidrocefalia presenta?
+O Arreabsortiva.
+O Obstructiva.
+O Hiperproductora.
+O Ex vacuo.
+E @C22-13
+W En el original solo se recordaban "arreabsortiva, hiperproductora y otra"; la cuarta opción se ha completado con "ex vacuo".
+--- 40|D|ng
+Q Paciente que presenta lumbociática por una hernia que afecta a la raíz S1. ¿Qué es más probable?
+O Reflejo rotuliano exaltado.
+O Reflejo rotuliano abolido.
+O Debilidad de la flexión dorsal del pie.
+O Debilidad de la flexión plantar del pie.
+E @C23A-14
+W En el original solo decía "Igual que la pregunta 14 del tipo 1".
+--- U1|D|ng
+Q ¿Cuál de las siguientes craneosinostosis es más grave?
+O Braquicefalia.
+O Trigonocefalia.
+O Dolicocefalia.
+O Oxicefalia.
+E La oxicefalia o turricefalia (cierre de varias suturas: coronal con sagital o lambdoidea, o ambas) es la más grave. Produce un cráneo en torre con alto riesgo de hipertensión intracraneal, papiledema y atrofia óptica, y suele requerir cirugía precoz.
+W Pregunta sin numerar en el original ("Oxicocefalea", errata por oxicefalia).
+
+########## C24A ##########
+@@ C24A
+--- 1|B|of
+Q Etiología de la hidrocefalia arreabsortiva:
+O Neurinoma del acústico.
+O Hemorragia subaracnoidea.
+O Glioblastoma multiforme.
+O Ninguna de las anteriores.
+E La hidrocefalia arreabsortiva (comunicante) se debe a un fallo de reabsorción del LCR en las granulaciones aracnoideas: hemorragia subaracnoidea, meningitis, carcinomatosis meníngea o hiperproteinorraquia. El neurinoma del acústico y el glioblastoma producen hidrocefalia obstructiva al comprimir el sistema ventricular.
+--- 2|B|of
+Q Clasificación de Spetzler-Martin de una MAV con nidus en lóbulo frontal derecho de 2 cm que drena a la vena de Trolard:
+O 0.
+O 1.
+O 2.
+O 3.
+E Tamaño menor de 3 cm = 1. Frontal derecho no elocuente = 0. Drenaje a la vena de Trolard (cortical, superficial) = 0. Total: grado 1.
+--- 4|B|of
+Q Se extrae un meningioma de la convexidad derecha con la duramadre pegada a él. ¿Qué puntuación tendría en la clasificación de Simpson?
+O 0.
+O 1.
+O 2.
+O 3.
+E @C23A-4
+--- 5|B|of
+Q Un aneurisma de 24 mm es:
+O Pequeño.
+O Mediano.
+O Grande.
+O Muy grande.
+E La plantilla oficial (en ambos modelos) clasifica un aneurisma de 24 mm como mediano, según la clasificación por tamaño que se usa en la asignatura, que reserva "grande" y "gigante" para tamaños mayores.
+W Ojo: con la clasificación más extendida (pequeño ≤5 mm, mediano 6-15 mm, grande 16-25 mm, gigante ≥25 mm), un aneurisma de 24 mm sería grande. Para este examen, la respuesta oficial es "mediano".
+--- 7|A|of
+Q Paciente que se cae mientras andaba en bici y padece una pérdida de conciencia de 5 minutos. Ahora, ya recuperado, ¿qué puntuación tiene en la GCS?
+O 15.
+O 14.
+O 9.
+O 3.
+E La GCS puntúa la exploración actual. Si a su llegada abre los ojos espontáneamente, está orientado y obedece órdenes, tiene 15, aunque haya perdido la conciencia unos minutos. Esa pérdida de conciencia es un factor de riesgo que obliga a hacer una TC.
+W En el original no se precisaba "ya recuperado", pero así lo exige la respuesta oficial (15).
+--- 8|A|of
+P 7
+Q Ese TCE se puede considerar:
+O Leve.
+O Moderado.
+O Grave.
+O Muy grave.
+E Con GCS 14-15 (13-15 en las clasificaciones clásicas) es un TCE leve, aunque haya habido una pérdida de conciencia breve.
+--- 9|B|of
+P 7
+Q Una TAC craneal muestra una fractura temporal derecha con hiperdensidad de 3 mm. ¿Cuál sería su opción terapéutica?
+O Analgesia y alta a domicilio.
+O Analgesia y observación hospitalaria.
+O Craneotomía exploradora.
+O Craneotomía exploradora y colocación de un sensor de PIC.
+E Fractura temporal con una pequeña lesión hiperdensa (3 mm) en un paciente con GCS 15: analgesia y observación hospitalaria con vigilancia neurológica (y TC de control si empeora), porque una fractura temporal puede lesionar la arteria meníngea media y producir un hematoma epidural. No hay indicación quirúrgica.
+--- 10|B|of
+P 7
+Q Nos avisan de que el paciente presenta como novedad una hemiplejia izquierda y tendencia al sueño. La nueva puntuación de GCS sería:
+O 15.
+O 14.
+O 9.
+O 3.
+E Por la somnolencia ya no abre los ojos de forma espontánea sino a la voz (3). La respuesta verbal sigue orientada (5) y la motora obedece órdenes con el lado sano (6; se puntúa la mejor respuesta). Total: 14. La hemiplejia es un signo focal que no resta puntos en la GCS, pero indica deterioro neurológico por una lesión con efecto de masa.
+--- 11|C|of
+P 10
+Q Tras realizar otra TC al paciente anterior (el que se cae de la bici y ahora tiene paresia), esperaremos encontrar:
+O Hiperdensidad intraparenquimatosa temporal derecha de 1 cm.
+O Hiperdensidad cóncavo-convexa en hemisferio izquierdo.
+O Hiperdensidad cóncavo-convexa en hemisferio derecho.
+O Ninguna.
+E Un deterioro con hemiplejia izquierda indica una lesión expansiva DERECHA. Entre las opciones, la que lo explica es una colección extraaxial cóncavo-convexa derecha (hematoma subdural agudo). Una hiperdensidad de 1 cm no justificaría el deterioro.
+--- 12|D|of
+Q Entre las actuaciones quirúrgicas realizadas se encuentra la colocación de un sensor de PIC, que mide un valor de 18 mmHg. ¿Cuál será la mejor opción terapéutica?
+O Manitol.
+O Hiperventilación.
+O Suero salino hipertónico.
+O No precisa tratamiento.
+E Una PIC de 18 mmHg está dentro del rango aceptado (el umbral de tratamiento es 20-22 mmHg). No necesita tratamiento específico: basta con las medidas generales y la vigilancia.
+--- 13|B|of
+Q En su evolución presenta una subida de PIC a 45 mmHg durante 7 minutos. Se trata de un registro:
+O Normal.
+O Onda A.
+O Ondas B.
+O Ondas C.
+E @C18-57
+--- 14|B|of
+P 13
+Q Su actitud terapéutica sería:
+O Manitol.
+O Hiperventilación.
+O Suero salino hipertónico.
+O No precisa tratamiento.
+E Ante una onda A (en meseta), la respuesta que espera esta asignatura es la hiperventilación, que reduce la PIC de forma rápida y transitoria por vasoconstricción hipocápnica.
+W La osmoterapia (manitol, salino hipertónico) también es tratamiento de primera línea de la HTIC y en la práctica suele emplearse antes. La hiperventilación debe ser breve (PaCO2 de 30-35 mmHg) por el riesgo de isquemia. La plantilla oficial da la B.
+--- 16|C,D|of
+Q Señala la FALSA:
+O Los germinomas se tratan con radioterapia.
+O La resección del tumor productor de GH suele recidivar.
+O La primera opción de tratamiento de los prolactinomas es la cirugía.
+O Los no funcionantes cursan asintomáticos.
+E Las opciones C y D son falsas. El prolactinoma se trata en primer lugar con agonistas dopaminérgicos (cabergolina mejor que bromocriptina), y la cirugía se reserva para la intolerancia o la resistencia. Los adenomas no funcionantes no son asintomáticos: producen síntomas por efecto de masa (hemianopsia bitemporal, cefalea, hipopituitarismo). Los germinomas son muy radiosensibles, y la recidiva tras la cirugía de los macroadenomas productores de GH es relativamente frecuente.
+W La plantilla del modelo 2 da por buenas la C y la D; la del modelo 1, solo la D (el alumno anotó "¡reclamar!"). Aquí se aceptan las dos.
+--- 17|B|of
+Q Sobre las MAV, señala la verdadera:
+O Las de grado 1 cursan con crisis epilépticas con más frecuencia que las demás.
+O Las pequeñas y de alto flujo tienen más probabilidad de sangrar.
+O La RM es la mejor técnica para su diagnóstico.
+O Todas son falsas.
+E Según la clave, las MAV pequeñas, con arterias nutricias de alta presión y flujo, tienen más riesgo de sangrar: la presión en las aferentes es mayor en las MAV pequeñas. Otros factores de riesgo de hemorragia son el drenaje venoso profundo exclusivo, la localización profunda, los aneurismas asociados y la hemorragia previa. La prueba de referencia es la arteriografía.
+--- 18|D|of
+Q Atendemos a un niño en cuya RM se objetiva dilatación triventricular con estenosis del acueducto. ¿Qué medida terapéutica se podría aplicar?
+O Ventriculostomía endoscópica.
+O Derivación ventrículo-peritoneal.
+O Drenaje lumbar externo.
+O a y b correctas.
+E @C22-12
+--- 20|B|of
+Q Mujer de 45 años con dolor de cabeza de 4 días de evolución que empeora gravemente cuando empieza a correr en una maratón. Diagnóstico:
+O Cefalea tensional.
+O Cefalea centinela.
+O Cefalea del deportista.
+O Cefalea hipertensiva.
+E Una cefalea de días de evolución que empeora bruscamente con el esfuerzo debe hacer pensar en una cefalea centinela: un pequeño sangrado aneurismático que precede a una HSA mayor. Hay que descartar la HSA con TC y, si es normal, con punción lumbar.
+--- 21|C|of
+P 20
+Q Respecto al caso anterior, se tratará de:
+O Hematoma subdural.
+O Contusión de 3 mm.
+O Hemorragia subaracnoidea.
+O Infarto.
+E @C23B-16
+--- 24|B|of
+Q ¿Cuáles son los meningiomas espinales más frecuentes?
+O Cervicales.
+O Dorsales.
+O Lumbares.
+O Sacros.
+E @C22-23
+--- 25|C|of
+Q Paciente de 48 años con pérdida de movilidad en miembros inferiores, anestesia con nivel D10 y retención de orina. Presenta un cuadro de:
+O Radiculopatía.
+O Síndrome de cola de caballo.
+O Compresión medular.
+O Ninguna de las anteriores.
+E @C22-24
+--- 26|B|of
+Q Paciente que tras un accidente de tráfico por alcance posterior presenta anestesia del lado derecho de todo el cuerpo desde C5, acompañada de hemiplejia izquierda. Se trata de:
+O Síndrome de arteria espinal anterior.
+O Síndrome de Brown-Séquard.
+O Compresión medular anterior.
+O Compresión medular posterior.
+E Una lesión cervical traumática con hemiplejia izquierda y anestesia (termoalgésica) derecha desde C5 corresponde a una hemisección medular izquierda: síndrome de Brown-Séquard (motor y propioceptivo del mismo lado, termoalgésico del contrario). El síndrome de la arteria espinal anterior es bilateral y respeta los cordones posteriores.
+--- 28|A|of
+Q Tras un TCE, el paciente necesita ayuda para la vida diaria:
+O Puntuación 3 en GOS.
+O Puntuación 4 en GOS.
+O Puntuación 10 en GCS.
+O Puntuación 12 en GCS.
+E @C23A-8
+--- 29|B|of
+Q Señale, de los meningiomas, lo FALSO:
+O Son más frecuentes en mujeres.
+O Se asocian a la neurofibromatosis tipo I.
+O Pueden ser intraventriculares.
+O Pueden estar presentes en niños.
+E Los meningiomas se asocian a la NF2, no a la NF1 (que asocia neurofibromas y gliomas de la vía óptica). Son más frecuentes en mujeres, pueden ser intraventriculares (trígono del ventrículo lateral) y aparecer en niños, aunque es raro (asociados a NF2 o a radioterapia previa).
+--- 30|D|of
+Q Seleccione la correcta:
+O El signo de Parinaud es característico de los craneofaringiomas.
+O El signo de Cushing consta de midriasis, bradicardia e hipotensión arterial.
+O La localización más frecuente de los aneurismas es la bifurcación de la ACM.
+O La posibilidad de metástasis cerebrales del melanoma está en un 50%.
+E El melanoma es uno de los tumores con más tendencia a metastatizar en el cerebro: alrededor del 40-60% de los pacientes en las series clínicas, y más en las autopsias. El síndrome de Parinaud es típico de los tumores de la región pineal (germinoma). La tríada de Cushing es hipertensión, bradicardia y alteración respiratoria, sin hipotensión ni midriasis. Los aneurismas son más frecuentes en el complejo de la comunicante anterior (30-35%), seguido de la comunicante posterior y de la bifurcación de la ACM.
+--- 31|A|of
+Q Una hernia discal a nivel L4-L5 puede cursar con:
+O Reflejo rotuliano abolido y déficit de cuádriceps.
+O Paresia para flexión plantar.
+O a y b correctas.
+O Ninguna es correcta.
+E Una hernia L4-L5 posterolateral comprime la raíz L5 (debilidad de la dorsiflexión del pie y del primer dedo, hipoestesia del dorso del pie, sin un reflejo fiable). Una hernia L4-L5 foraminal o extraforaminal comprime L4 (rotuliano abolido, cuádriceps), por eso "puede cursar" con A. La paresia de la flexión plantar corresponde a S1 (hernia L5-S1), así que "a y b" no es correcta.
+W En el original estaba marcada la C y el alumno anotó "¡reclamar! ¿no sería la A?". La plantilla oficial da la A, y también la da en el modelo 2.
+--- 32|D|of
+Q Entre la clínica de la estenosis del canal lumbar podemos encontrar, EXCEPTO:
+O Alteraciones urinarias.
+O Claudicación neurógena a los 500 m.
+O Dolor lumbar.
+O Empeoramiento con flexión del tronco.
+E La estenosis del canal lumbar produce lumbalgia, claudicación neurógena al caminar cierta distancia y, en casos avanzados, alteraciones urinarias. Los síntomas MEJORAN con la flexión del tronco y empeoran con la extensión.
+--- 36|C|of
+Q Entre las secuelas del TCE encontramos:
+O Hematoma subdural crónico.
+O Fracturas evolutivas.
+O Calcificación del codo.
+O Todas.
+E @C22-36
+W La clave oficial (2023 y 2024-25) solo acepta la calcificación del codo (osificación heterotópica).
+--- 37|C|of
+Q La fractura evolutiva:
+O Es una secuela poco frecuente.
+O Se conoce como fractura en pelota de ping-pong.
+O Se produce por la interposición de tejido blando entre el hueso.
+O Con el tiempo se cierra sola.
+E @C23A-37
+--- 40|C|of
+Q Etiología de la hidrocefalia no comunicante. Encontramos:
+O Meningitis.
+O Carcinomatosis meníngea.
+O Hemorragia subaracnoidea.
+O Ninguna de las anteriores.
+E La clave oficial marca la hemorragia subaracnoidea. En la fase aguda, la sangre y los coágulos intraventriculares pueden obstruir el acueducto o el IV ventrículo y producir una hidrocefalia obstructiva (no comunicante). A largo plazo, la HSA produce sobre todo hidrocefalia comunicante (arreabsortiva), igual que la meningitis y la carcinomatosis.
+W Ojo, pregunta discutible: la HSA, la meningitis y la carcinomatosis causan típicamente hidrocefalia COMUNICANTE, y en este mismo examen la HSA es la respuesta de la hidrocefalia "arreabsortiva". La clave oficial (ambos modelos) da la C.
+
+########## C24B ##########
+@@ C24B
+--- 1|C|of
+Q ¿Cuál de las siguientes es causa de hidrocefalia no comunicante?
+O Meningitis.
+O La carcinomatosis meníngea.
+O Hemorragia subaracnoidea.
+O Ninguna de las anteriores.
+E @C24A-40
+W Ojo, pregunta discutible: la HSA causa típicamente hidrocefalia comunicante (arreabsortiva), aunque en fase aguda el coágulo puede obstruir el sistema ventricular. La clave oficial da la C. En el original: "Cuál es una hidrocefalia no comunicante o algo así".
+--- 2|A|of
+Q Varón de 30 años que acude a urgencias contando que mientras montaba en bicicleta sufrió una caída con golpe en la cabeza y pérdida de conciencia de unos 5 minutos. Según la escala de Glasgow (a su llegada, ya recuperado):
+O 15.
+O 14.
+O 9.
+O 3.
+E @C24A-7
+--- 3|A|of
+P 2
+Q En la pregunta anterior se trata de un TCE:
+O Leve.
+O Moderado.
+O Grave.
+O Muy grave.
+E @C24A-8
+--- 4|B|of
+P 2
+Q Una TAC craneal muestra una fractura temporal derecha con hiperdensidad de 3 mm. ¿Cuál sería su opción terapéutica?
+O Analgesia y alta a domicilio.
+O Analgesia y observación hospitalaria.
+O Craneotomía exploradora.
+O Craneotomía exploradora y colocación de un sensor de PIC.
+E @C24A-9
+--- 5|B|of
+P 2
+Q Nos avisan de que el paciente presenta como novedad una hemiplejia izquierda y tendencia al sueño. La nueva puntuación de GCS sería:
+O 15.
+O 14.
+O 9.
+O 3.
+E @C24A-10
+W En el original las letras eran E-H.
+--- 6|C|of
+P 5
+Q Tras la realización de una nueva TAC, ¿cuál de las siguientes imágenes esperaría encontrar?
+O Hiperdensidad intraparenquimatosa temporal derecha de 1 cm.
+O Hiperdensidad cóncavo-convexa sobre hemisferio izquierdo.
+O Hiperdensidad cóncavo-convexa sobre hemisferio derecho.
+O Ninguna de las anteriores.
+E @C24A-11
+--- 7|D|of
+Q Entre las actuaciones quirúrgicas realizadas se encuentra la colocación de un sensor de PIC, que mide un valor de 18 mmHg. ¿Cuál será la mejor opción terapéutica?
+O Manitol.
+O Hiperventilación.
+O Suero salino hipertónico.
+O No precisa tratamiento.
+E @C24A-12
+W En el original las letras eran E-H.
+--- 8|B|of
+Q En su evolución presenta una subida de PIC a 45 mmHg durante 7 minutos. Se trata de un registro:
+O Normal.
+O Onda A.
+O Ondas B.
+O Ondas C.
+E @C18-57
+W En el original las letras eran E-H.
+--- 9|B|of
+P 8
+Q Su actitud terapéutica sería:
+O Manitol.
+O Hiperventilación.
+O Suero salino hipertónico.
+O No precisa tratamiento.
+E @C24A-14
+W La osmoterapia (manitol, salino hipertónico) es también de primera línea; la respuesta oficial de esta asignatura ante la onda A es la hiperventilación. En el original las letras eran E-H.
+--- 11|B|of
+Q Tras el diagnóstico de una MAV con nidus en lóbulo frontal derecho de 2 cm y drenaje a la vena de Trolard, ¿qué grado de Spetzler-Martin le corresponde?
+O 0.
+O 1.
+O 2.
+O 3.
+E @C24A-2
+W En el original: "vena de Troland" (errata por Trolard).
+--- 12|C|of
+Q Sobre las MAV, la correcta:
+O En las de alto flujo aparecen aneurismas en un 50%.
+O No pueden tratarse con radiocirugía.
+O Podemos encontrar insuficiencia cardiaca asociada.
+O Todas falsas.
+E Las MAV de alto flujo, sobre todo en neonatos y lactantes (malformación de la vena de Galeno), pueden producir insuficiencia cardiaca de alto gasto. Los aneurismas asociados aparecen en el 10-20% (no en el 50%), y las MAV pequeñas son buenas candidatas a radiocirugía.
+W En el original la opción C decía "IC asociada" (insuficiencia cardiaca).
+--- 13|B|of
+Q Mujer de 45 años con dolor de cabeza de 4 días de evolución que empeora gravemente cuando empieza a correr en una maratón. Diagnóstico:
+O Cefalea tensional.
+O Cefalea centinela.
+O Cefalea del deportista.
+O Cefalea hipertensiva.
+E @C24A-20
+W En el original las letras eran E-H.
+--- 14|C|of
+P 13
+Q Respecto al caso anterior, se tratará de:
+O Hematoma subdural.
+O Contusión de 3 mm.
+O Hemorragia subaracnoidea.
+O Infarto.
+E @C23B-16
+W En el original las letras eran E-H.
+--- 15|B|of
+Q ¿Cómo se considera un aneurisma de 24 mm?
+O Pequeño.
+O Mediano.
+O Grande.
+O Gigante.
+E @C24A-5
+W Ojo: con la clasificación más extendida (pequeño ≤5 mm, mediano 6-15 mm, grande 16-25 mm, gigante ≥25 mm), un aneurisma de 24 mm sería grande. Para este examen, la respuesta oficial es "mediano".
+--- 16|B|of|rec
+Q ¿Cuál de los siguientes es un tratamiento de la epilepsia?
+O Craniectomía descompresiva.
+O Estimulación del nervio vago.
+O Ventriculostomía endoscópica.
+O Derivación ventrículo-peritoneal.
+E La estimulación del nervio vago (izquierdo) es un tratamiento paliativo de la epilepsia farmacorresistente no candidata a cirugía resectiva: reduce la frecuencia de crisis a la mitad o más en aproximadamente la mitad de los pacientes. Las demás son técnicas para la HTIC o la hidrocefalia.
+W Reconstruida: en el original solo constaban la pregunta y la respuesta ("estimulación vagal").
+--- 20|B|of
+Q Se extrae un meningioma de la convexidad derecha con la duramadre pegada a él. ¿Qué puntuación tendría en la clasificación de Simpson?
+O 0.
+O 1.
+O 2.
+O 3.
+E @C23A-4
+--- 22|D|of
+Q Seleccione la correcta:
+O El signo de Parinaud es característico de los craneofaringiomas.
+O El signo de Cushing consta de midriasis, bradicardia e hipotensión arterial.
+O La localización más frecuente de los aneurismas es la bifurcación de la ACM.
+O La posibilidad de metástasis cerebrales del melanoma está en un 50%.
+E @C24A-30
+--- 23|C,D|of
+Q Señala la FALSA:
+O Los germinomas se tratan con radioterapia.
+O La resección del tumor productor de GH suele recidivar.
+O La primera opción de tratamiento de los prolactinomas es la cirugía.
+O Los no funcionantes cursan asintomáticos.
+E @C24A-16
+W La plantilla oficial de este modelo da por buenas la C y la D. En el original las letras eran E-H.
+--- 27|D|of
+Q Entre la clínica de estenosis de canal medular, podemos encontrarnos todas, EXCEPTO:
+O Alteraciones urinarias.
+O Claudicación neurógena a los 500 m.
+O Dolor lumbar.
+O Empeoramiento a la flexión del tronco.
+E @C24A-32
+--- 28|B|of
+Q Con respecto a las MAV cerebrales, marque la verdadera:
+O Las de grado 1 se asocian con crisis convulsivas más que las demás.
+O Las pequeñas y de alto flujo sangran más que las demás.
+O La RMN es la mejor prueba para hacer después el tratamiento.
+O Todas son falsas.
+E @C24A-17
+--- 29|C|of
+Q Es indicación de radiocirugía:
+O Quiste coloide del III ventrículo.
+O Hematoma intraparenquimatoso.
+O Neurinoma del acústico.
+O Aneurismas cerebrales.
+E La radiocirugía está indicada en schwannomas vestibulares (sobre todo de menos de 3 cm), MAV pequeñas, meningiomas y metástasis. El quiste coloide se trata con cirugía (endoscópica), y los hematomas y los aneurismas no se tratan con radiocirugía.
+--- 30|D|of
+Q Señale la respuesta correcta en relación a la etiología de los hematomas espinales:
+O Anticoagulación.
+O Consumo de cocaína.
+O Déficit de vitamina C.
+O Todas las anteriores.
+E Son causas de hematoma espinal la anticoagulación, las coagulopatías, la cocaína (HTA, vasculopatía) y el déficit de vitamina C (escorbuto: fragilidad capilar y sangrados). En 2023 se preguntaba por la vitamina D, que no produce sangrados.
+--- 31|B|of|rec
+Q ¿Cuál es la localización más frecuente del meningioma espinal?
+O Cervical.
+O Dorsal.
+O Lumbar.
+O Sacra.
+E @C22-23
+W Reconstruida: en el original constaba "Meningitis espinal, la más frecuente la DORSAL" (errata por meningioma), sin opciones.
+--- 32|C|of
+Q Paciente de 48 años con cuadro de pérdida de movilidad en miembros inferiores, anestesia con nivel D10 y retención de orina. El paciente presenta un cuadro de:
+O Radiculopatía.
+O Síndrome de cola de caballo.
+O Compresión medular.
+O Ninguna de las anteriores.
+E @C22-24
+--- 33|B|of|rec
+Q Paciente que tras un accidente de tráfico por alcance posterior presenta anestesia del lado derecho de todo el cuerpo desde C5, acompañada de hemiplejia izquierda. Se trata de:
+O Síndrome de arteria espinal anterior.
+O Síndrome de Brown-Séquard.
+O Compresión medular anterior.
+O Compresión medular posterior.
+E @C24A-26
+W Reconstruida: en el original solo se conservaban "Pregunta sobre la ME" y la respuesta "Síndrome Brown". Se ha completado con el caso equivalente del modelo Tipo 1.
+--- 34|C|of
+Q Entre las secuelas del TCE encontramos:
+O Hematoma subdural crónico.
+O Fracturas evolutivas.
+O Calcificación del codo.
+O Todas.
+E @C22-36
+W La clave oficial (2023 y 2024-25) solo acepta la calcificación del codo (osificación heterotópica).
+--- 36|A|of|rec
+Q Paciente dependiente para la vida diaria tras un TCE:
+O GOS = 3.
+O GOS = 4.
+O GCS = 10.
+O GCS = 12.
+E @C23A-8
+W En el original solo constaban las opciones A y B; C y D proceden de la pregunta equivalente del modelo Tipo 1.
+--- 37|B|of
+Q Con respecto a los meningiomas, señale qué dato es falso:
+O Más frecuente en mujeres.
+O Se ven en neurofibromatosis tipo 1.
+O Pueden verse intraventriculares.
+O Pueden verse en niños.
+E @C24A-29
+--- 38|A|of
+Q Una hernia discal a nivel L4-L5 puede cursar con:
+O Rotuliano abolido y déficit del cuádriceps.
+O Paresia del flexor plantar.
+O a y b son correctas.
+O Ninguna es correcta.
+E @C24A-31
+--- 40|B|of
+Q Etiología de la hidrocefalia arreabsortiva:
+O Neurinoma del acústico.
+O Hemorragia subaracnoidea.
+O Glioblastoma multiforme.
+O Ninguna.
+E @C24A-1

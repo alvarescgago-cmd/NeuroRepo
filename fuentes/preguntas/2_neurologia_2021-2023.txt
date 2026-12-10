@@ -1,0 +1,707 @@
+########## N21 ##########
+@@ N21
+--- 1|A|md
+Q Ante una sospecha de mielopatía aguda, la prueba complementaria que debemos realizar con mayor urgencia es:
+O Resonancia magnética medular.
+O TAC de columna.
+O Rx cervical.
+O Punción lumbar.
+E Ante una sospecha de mielopatía aguda la prueba urgente es la RM medular (y craneal si procede), para descartar una compresión que requiera tratamiento inmediato. La radiografía y la TC son poco sensibles para la médula. La punción lumbar se hace después, una vez descartada la compresión.
+--- 2|D|md
+Q Si encontramos una extinción sensitiva izquierda en la exploración neurológica, ¿cuál sería la localización más probable de la zona afectada responsable de ese signo clínico?
+O Hemisferio cerebral derecho, corteza frontal.
+O Hemisferio cerebral derecho, región subcortical.
+O Hemisferio cerebral derecho, corteza temporal.
+O Hemisferio cerebral derecho, corteza parietal.
+E La extinción sensitiva consiste en no percibir el estímulo del lado contralateral cuando se estimulan los dos lados a la vez. Es un fenómeno de inatención o negligencia por lesión de la corteza parietal, típicamente la derecha (hemisferio no dominante).
+--- 3|A|md
+Q Los siguientes síntomas o signos son comunes en la esclerosis lateral amiotrófica, EXCEPTO uno, ¿cuál es?
+O Diplopía.
+O Disfagia.
+O Espasticidad.
+O Fasciculaciones.
+E La ELA afecta a la primera y a la segunda motoneurona: debilidad, atrofia, fasciculaciones, espasticidad, hiperreflexia, disartria y disfagia. Se respetan característicamente la motilidad ocular extrínseca (la diplopía es rara), la sensibilidad y los esfínteres.
+--- 4|D|md
+Q Hombre, 74 años. Hipertenso en tratamiento con enalapril (control irregular). Ingresa en Unidad de Ictus con cuadro de síndrome hemimotor-hemisensitivo izquierdo de 4 horas de evolución. NIHSS = 5. La TAC cerebral muestra una hemorragia intracraneal en tálamo derecho, abierta a ventrículos. La RM cerebral realizada durante el ingreso muestra microhemorragias crónicas en localización profunda (ganglios de la base y parte profunda de los hemisferios cerebelosos), sin visualizarse lesiones subyacentes a la hemorragia. ¿Cuál es la etiología más probable de la hemorragia?
+O Metástasis cerebral.
+O Fármacos antiagregantes.
+O Angiopatía amiloidea.
+O Microangiopatía hipertensiva.
+E Una hemorragia talámica (profunda) en un hipertenso mal controlado, con microhemorragias de localización profunda en la RM (ganglios basales, tálamo, tronco, cerebelo profundo) y sin lesión subyacente, se debe a microangiopatía hipertensiva. La angiopatía amiloide produce hemorragias y microhemorragias lobares o corticales y siderosis superficial.
+--- 5|C|md
+Q En un paciente anticoagulado con Sintrom que presenta una HIC con un INR de 3,5, la actitud terapéutica más correcta sería:
+O Factor VII recombinante.
+O Administrar complejo protrombínico en dosis ajustada al peso y al grado de anticoagulación.
+O Administrar complejo protrombínico en dosis ajustada y asociar vitamina K.
+O Administrar vitamina K, una ampolla cuanto antes y otra de rescate unas horas después.
+E Ante una hemorragia intracraneal con acenocumarol se revierte de inmediato con concentrado de complejo protrombínico (dosis según peso e INR) y se ASOCIA vitamina K IV (10 mg): el efecto del complejo es transitorio y la vitamina K mantiene la reversión. El factor VII recombinante no se recomienda, y la vitamina K sola actúa demasiado lenta.
+--- 6|C|md
+Q En relación a la encefalopatía, señale la opción FALSA:
+O El estado alterado de conciencia tiene su origen en la disfunción de un órgano o sistema externo al cerebro.
+O Suele cursar sin síntomas neurológicos focales.
+O El déficit de atención suele mantenerse constante desde un inicio, sin fluctuaciones.
+O La alteración de la conciencia puede ir desde déficits neuropsicológicos sutiles hasta el coma.
+E La encefalopatía tóxico-metabólica cursa típicamente con una alteración FLUCTUANTE de la atención y del nivel de conciencia, sin focalidad (salvo excepciones como la hipoglucemia), por la disfunción de un órgano o sistema externo al cerebro. Va desde déficits sutiles hasta el coma.
+--- 7|B|md
+Q Paciente varón de 59 años, última vez visto bien a las 00:00, llegada al hospital 03:00, clínica de ictus hemisférico derecho, la TC cerebral muestra ausencia de hemorragia y signos precoces de isquemia de extensión reducida (ASPECTS 8), y el angio-TC muestra oclusión de arteria cerebral media derecha, segmento M1. Indique la estrategia de reperfusión más adecuada:
+O Trombectomía mecánica aislada (TEV primario).
+O Trombólisis intravenosa seguida de trombectomía mecánica.
+O No tiene indicación por la gravedad clínica.
+O Trombólisis intravenosa.
+E Está a 3 h de la última vez visto bien, con ASPECTS 8 y oclusión de M1, sin contraindicaciones: trombólisis IV (dentro de las 4,5 h) seguida de trombectomía mecánica, sin esperar a ver la respuesta al trombolítico.
+--- 8|C|md
+Q ¿Cuál de los siguientes NO es un biomarcador de la enfermedad de Alzheimer?
+O Aumento de proteína Tau hiperfosforilada.
+O Atrofia temporal medial en resonancia magnética.
+O Polimorfismo ApoE ε4 en homocigosis (ε4/ε4).
+O PET de amiloide positivo.
+E APOE ε4, incluso en homocigosis, es un factor de riesgo genético, no un biomarcador: no indica que exista la patología de la EA. Los biomarcadores son de amiloide (PET de amiloide, descenso de Aβ42 en LCR), de tau (p-tau elevada) y de neurodegeneración (atrofia temporal medial, hipometabolismo en PET-FDG).
+--- 9|C|md
+Q Señale la opción incorrecta respecto a la MG:
+O Los anticuerpos antirreceptor de acetilcolina son positivos en el 80% de los casos de MG generalizada.
+O Predominio vespertino.
+O Los síntomas sensitivos son fluctuantes y muy discapacitantes.
+O Debilidad muscular fluctuante.
+E La miastenia gravis produce debilidad muscular fluctuante y fatigable, que empeora con el esfuerzo y por la tarde, y NO tiene síntomas sensitivos. Los anti-RACh son positivos en el 80-85% de las formas generalizadas.
+--- 10|A|md
+Q Una mujer de 78 años consulta por un cuadro progresivo de un año de evolución consistente en déficit de memoria episódica asociado a dificultad para evocar las palabras y leve desorientación temporal. La valoración neuropsicológica muestra puntuaciones límite entre la normalidad y el deterioro cognitivo. Los estudios analíticos básicos, la vitamina B12 y la TSH son normales. El TC cerebral es normal. ¿Cuál de las siguientes es una información esencial para realizar un diagnóstico sindrómico?
+O Información funcional para determinar el grado de autonomía.
+O Antecedentes familiares de demencia.
+O Estudio de biomarcadores en LCR.
+O Resonancia magnética cerebral.
+E El diagnóstico SINDRÓMICO (deterioro cognitivo leve frente a demencia) depende de la repercusión funcional en las actividades de la vida diaria, valorada con un informador fiable. Los biomarcadores, la RM y los antecedentes familiares sirven para el diagnóstico etiológico.
+--- 11|C|md
+Q Paciente varón de 59 años. A las 2:00 am, la mujer se encuentra al paciente tirado en el suelo del salón, con imposibilidad para emitir y comprender lenguaje y pérdida de fuerza en hemicuerpo derecho. Le había visto bien por última vez a las 0:00, cuando se fue a la cama. Indique qué es lo mejor que podría hacer si fuese la mujer de este hombre:
+O Buscar ayuda médica a través del centro de atención primaria.
+O Llamar a mi mejor amiga para que me ayude a llevarle al hospital más cercano.
+O Llamar al Servicio de Emergencias Médicas (SEM) – 112.
+O Llevar al marido a la cama y esperar a que se le pase.
+E Ante síntomas de ictus hay que llamar al 112. El SEM activa el código ictus y traslada al paciente en el menor tiempo posible al hospital adecuado, con trombólisis o trombectomía disponibles. Acudir por medios propios o al centro de salud retrasa el tratamiento.
+--- 12|A|md
+Q Respecto a la neuralgia esencial del trigémino, una de las siguientes es falsa:
+O El dolor suele interferir el sueño nocturno.
+O Aparece en edades por encima de los 50 años.
+O El dolor es episódico, de tipo neurálgico.
+O Las ramas más frecuentemente afectas son la segunda o tercera.
+E La neuralgia esencial del trigémino produce un dolor paroxístico, lancinante y breve (segundos), sobre todo en el territorio de V2 y V3, desencadenado por estímulos táctiles en zonas gatillo, en mayores de 50 años, con exploración normal. Característicamente RESPETA el sueño.
+--- 13|A|md
+Q Paciente de 65 años que consulta por episodio transitorio de alteración del lenguaje. La resonancia magnética no muestra lesión aguda. El estudio de eco-Doppler de troncos supraaórticos muestra una estenosis crítica de arteria carótida interna izquierda. ¿Qué tratamiento antitrombótico indicaría de entrada?
+O Doble antiagregación 1 mes y después pasar a simple.
+O Aspirina 100 mg/día.
+O Aspirina 300 mg/día.
+O Doble antiagregación con AAS 100 y clopidogrel 75 (tras carga), indefinido.
+E AIT por una estenosis carotídea crítica sintomática: doble antiagregación (AAS + clopidogrel) a corto plazo (unas 3-4 semanas) y después antiagregación simple, mientras se programa la revascularización carotídea precoz (endarterectomía o stent, idealmente en menos de 2 semanas). La doble antiagregación indefinida aumenta las hemorragias sin beneficio adicional.
+--- 14|C|md
+Q Una de las siguientes características no es habitual en el síndrome de Guillain-Barré:
+O Labilidad vegetativa.
+O Pérdida de fuerza progresiva ascendente.
+O Nivel sensitivo a nivel umbilical.
+O Abolición de los reflejos osteotendinosos.
+E El SGB cursa con debilidad progresiva ascendente, arreflexia y disautonomía (labilidad vegetativa). Un nivel sensitivo es propio de una mielopatía y obliga a replantear el diagnóstico.
+--- 15|D|md
+Q ¿Cuál es el síntoma que comparten las enfermedades de la unión neuromuscular?
+O Piramidalismo.
+O Afectación de esfínteres.
+O Afectación sensitiva.
+O Debilidad muscular.
+E Las enfermedades de la unión neuromuscular (miastenia gravis, Eaton-Lambert, botulismo) tienen en común la debilidad muscular (fatigable), sin alteración sensitiva, piramidal ni de esfínteres.
+--- 16|B|md
+Q De los siguientes signos clínicos, el que menos apoya la orientación topográfica de mielopatía es:
+O Reflejo cutáneo plantar extensor bilateral.
+O Abolición de reflejos rotuliano y aquíleo.
+O Nivel sensitivo.
+O Paraparesia.
+E La mielopatía produce paraparesia, nivel sensitivo, Babinski bilateral, hiperreflexia (salvo en la fase de shock medular) y alteración de esfínteres. La abolición de los reflejos rotulianos y aquíleos orienta a una lesión de segunda motoneurona, de raíz o de nervio (polineuropatía, polirradiculopatía), y por eso es lo que menos apoya una mielopatía.
+--- 17|B|md
+Q Indica cuál de los siguientes no es un signo típico de afectación de primera neurona motora:
+O Reflejo maseterino exaltado.
+O Fasciculaciones.
+O Espasticidad.
+O Paresia.
+E Las fasciculaciones son un signo de segunda motoneurona. El reflejo maseterino exaltado indica afectación de la primera motoneurona por encima de la protuberancia (muy útil en la ELA). La espasticidad y la paresia también aparecen en la lesión de primera motoneurona.
+--- 18|C|md
+Q Varón de 76 años que acude a la consulta por alteración en la articulación del lenguaje y dificultad para tragar líquidos desde hace 4 meses. En el último mes inicia con torpeza motora en extremidades inferiores, tropiezos y caídas frecuentes. En la exploración se evidencia una disartria moderada, atrofia y fasciculaciones linguales, debilidad generalizada en extremidades inferiores de predominio distal, atrofia muscular y fasciculaciones generalizadas. Los reflejos musculares son vivos y simétricos y la sensibilidad es normal. El diagnóstico más probable es:
+O Síndrome de atrofia bulboespinal de Kennedy.
+O Atrofia muscular progresiva.
+O Esclerosis lateral amiotrófica.
+O Atrofia muscular espinal de inicio en el adulto.
+E Hay signos de primera motoneurona (reflejos vivos en músculos atróficos) y de segunda (atrofia y fasciculaciones linguales y generalizadas) en las regiones bulbar y espinal, sin alteración sensitiva: ELA de inicio bulbar. La atrofia muscular progresiva, la AME y la enfermedad de Kennedy afectan solo a la segunda motoneurona, con reflejos disminuidos.
+--- 19|C|md
+Q En un paciente de 25 años que presenta un cuadro progresivo de 2 años de evolución de temblor de reposo y postural y distonía no debemos dejar de solicitar:
+O Estudio genético de enfermedad de Parkinson.
+O Estudio neurofisiológico con EEG y EMG.
+O Niveles de cobre y ceruloplasmina en sangre.
+O Estudio genético de distonía.
+E En todo paciente joven (menor de 40-50 años) con un trastorno del movimiento (temblor, distonía, parkinsonismo) hay que descartar la enfermedad de Wilson, porque es tratable: ceruloplasmina y cobre séricos, cobre en orina de 24 h y búsqueda del anillo de Kayser-Fleischer.
+--- 20|A|md
+Q Respecto a la atrofia muscular espinal (AME), señale la opción CORRECTA:
+O Tiene lugar una degeneración de las motoneuronas del asta anterior de la médula espinal.
+O El tipo de herencia más frecuente es la autosómica dominante.
+O Las formas de inicio más precoces tienen mejor pronóstico.
+O La vía de administración de Nusinersen es intravenosa.
+E La AME es una degeneración de las motoneuronas del asta anterior (y de los núcleos motores bulbares) por deleción homocigota del gen SMN1. Es autosómica recesiva, las formas de inicio más precoz (tipo 1) son las más graves, y el nusinersen se administra por vía intratecal (el onasemnogén es IV y el risdiplam, oral).
+--- 21|C|md
+Q Varón 15 años, clínica progresiva en días de parestesias ascendentes desde pies hasta brazos, con paresia de 4 extremidades. En RM cervical se observa una lesión centromedular, extensa, de 4 cuerpos vertebrales, con edema. ¿Pensarías en un primer episodio de esclerosis múltiple?
+O Sí, es lo más probable, por frecuencia.
+O No, la clínica no suele ser ascendente.
+O No, la lesión medular es demasiado extensa.
+O No, es muy joven.
+E Una lesión medular longitudinalmente extensa (3 o más segmentos vertebrales) y centromedular orienta a NMOSD (anti-AQP4), MOGAD o mielitis infecciosa o parainfecciosa. Las lesiones medulares de la EM son cortas (menos de 2 segmentos), periféricas y excéntricas.
+--- 22|A|md
+Q Mujer de 30 años, pérdida de visión secuencial, con dolor, progresiva en días. Selecciona la incorrecta.
+O Le haría una RM cerebral como primera exploración.
+O La anamnesis debe incluir forzosamente antecedentes infecciosos o vacunales.
+O Pedirle una valoración oftalmológica como primera exploración.
+O Es más probable que esté en contexto de una MOGAD que de una esclerosis múltiple.
+E Ante una pérdida visual dolorosa la primera exploración es la oftalmológica (agudeza visual, colores, campimetría, fondo de ojo, OCT); la RM viene después. Una neuritis óptica bilateral secuencial y grave hace pensar en MOGAD o NMOSD antes que en EM, y la anamnesis debe recoger infecciones o vacunas previas.
+--- 23|C|md
+Q ¿Cuál de las siguientes afirmaciones sobre el diagnóstico de migraña no es correcta?
+O La intensidad de un ataque de migraña suele ser al menos moderada.
+O Los síntomas del aura suelen ser unilaterales y con componente irritativo.
+O Con 2 episodios de dolor es suficiente para llegar a diagnóstico de migraña.
+O El concepto migraña crónica implica al menos 15 días de cefalea al mes con 8 de ellos de características migrañosas.
+E La migraña sin aura exige al menos 5 crisis (2 en la migraña con aura). El resto es correcto: intensidad moderada o grave, aura típicamente unilateral y con síntomas positivos, y migraña crónica definida como 15 o más días de cefalea al mes durante más de 3 meses, con al menos 8 de características migrañosas.
+--- 24|D|md
+Q La exploración neurológica del paciente muestra: paciente vigil. Desviación oculocefálica hacia la izquierda. Afasia global. Hemianopsia homónima derecha por maniobra de amenaza. Hemiparesia facio-braquio-crural derecha (braquial 0/5, crural 2/5). Sensibilidad corporal no valorable. Babinski derecho. Tras explorar al paciente en el domicilio, uno de sus compañeros del SEM dice: "esto es un ictus isquémico seguro, creo que deberíamos pincharle heparina subcutánea para ir disolviendo el trombo hasta llegar al hospital". Usted tras escucharle, piensa:
+O Mejor aspirina en lugar de heparina.
+O Mejor carga de clopidogrel de 300 mg.
+O Me parece buena idea, se lo ponemos.
+O Mejor no le ponemos ningún fármaco antitrombótico hasta llegar al hospital.
+E En la fase prehospitalaria no se da ningún antitrombótico (heparina, aspirina ni clopidogrel): sin neuroimagen no se puede descartar una hemorragia, y además podría contraindicar la trombólisis. La prioridad es trasladar rápido al hospital adecuado.
+--- 25|B|md
+Q ¿En cuál de las cefaleas trigémino-autonómicas la duración de los ataques de dolor es menor?
+O Hemicránea paroxística.
+O SUNCT.
+O Hemicránea continua.
+O Cefalea en acúmulos.
+E @N20-25
+
+########## N22 ##########
+@@ N22
+--- 1|B|ng|rec
+I img4|RM: T2 axial · T2 FLAIR axial · T1 sagital con contraste
+Q Caso clínico (con imágenes de un examen de casos clínicos de años anteriores) compatible con esclerosis múltiple: varón de 39 años con diplopía binocular por paresia del VI par izquierdo, hiperreflexia y Babinski izquierdos e inestabilidad de la marcha de 7 días de evolución. La RM muestra lesiones ovoideas periventriculares, yuxtacorticales e infratentoriales, algunas con captación de contraste. Señale la FALSA:
+O Presenta lesiones con diferente grado de actividad, lo cual sugiere diseminación en tiempo.
+O Podríamos empezar ya el tratamiento inmunomodulador.
+O En el diagnóstico diferencial entraría una vasculitis del SNC.
+O Estaría indicado realizar una punción lumbar para estudio de LCR.
+E @N20M-15
+W Reconstruida: en el original solo figuraba "parece una EM, señalar la falsa" y la opción correcta ("Empezar tratamiento inmunomodulador"). Se ha completado con el caso equivalente (2020 y 2023), cuyas imágenes se muestran.
+--- 2|C|ng|rec
+Q Señalar la falsa respecto a las meningitis crónicas:
+O Es frecuente la asociación de clínica neuropsicológica, predominantemente en forma de enlentecimiento psicomotor.
+O La clínica y la alteración del LCR se prolongan durante más de 4 semanas.
+O LCR con pleocitosis polimorfonuclear.
+O Es frecuente la diseminación por la base del cráneo, con paresia de pares craneales e infiltración perivascular de arterias del polígono de Willis.
+E @N18-21
+W Reconstruida: en el original solo aparecía la opción correcta. Las demás proceden de la misma pregunta de 2018.
+--- 3|C|ng|rec
+Q En una neuropatía óptica desmielinizante no se espera:
+O Dolor con los movimientos oculares.
+O Alteración en la discriminación de los colores.
+O Aumento de la VSG y PCR.
+O Fondo de ojo normal.
+E @N23-31
+W Reconstruida: en el original solo aparecía la opción correcta. Las demás proceden de la misma pregunta de dic 2023.
+--- 4|B|ng|rec
+Q Un varón de 76 años consulta por un cuadro clínico de deterioro cognitivo progresivo de dos años de evolución con repercusión funcional clara en las actividades diarias. En la exploración neuropsicológica se aprecia un déficit de memoria episódica leve e importante afectación de la orientación espacial. La exploración neurológica muestra bradicinesia e hipertonía asimétrica de miembros, sin temblor. Recientemente ha comenzado con alucinaciones visuales. ¿Cuál de los siguientes enunciados es falso en relación con su proceso?
+O Realizaría una prueba terapéutica con rivastigmina y levodopa como primera opción.
+O Esperaría encontrar inclusiones de ubicuitina en el cerebro como dato predominante en el estudio patológico.
+O El SPECT cerebral con ioflupano podría aportar información muy relevante para el diagnóstico.
+O La presencia de fluctuaciones y una historia sugestiva de un trastorno de conducta del sueño REM desde 20 años antes contribuiría a hacer un diagnóstico más preciso.
+E @N23-26
+W Reconstruida: en el original solo constaba "caso de enfermedad por cuerpos de Lewy" y la opción correcta. Se ha completado con el caso equivalente de dic 2023.
+--- 5|B|eq|rec
+Q Varón de 30 años que consulta por cefaleas perioculares unilaterales que progresan rápidamente hasta hacerse muy intensas. Las crisis de dolor duran entre 30-60 minutos, ocurren 2-3 veces al día y se acompañan de lagrimeo en el ojo que le duele y rinorrea unilateral. ¿Cuál es el tratamiento preventivo más adecuado?
+O Prednisona oral con retirada en 2-3 meses.
+O Prednisona oral con retirada en un mes, asociada a verapamilo oral a dosis de 80-180 mg cada 8 horas.
+O Carbamazepina a dosis de 600-1200 mg al día.
+O Indometacina a dosis de 50 mg cada 8 horas durante un mes.
+E @N23-32
+W Reconstruida: en el original solo constaba "De la cefalea en racimos... tratamiento", sin opciones ni respuesta. Se ha completado con la pregunta equivalente de dic 2023 (clave oficial B).
+--- 6|C|ng|rec
+Q Respecto a la clínica en la ELA, señale la verdadera:
+O La oftalmoparesia es una manifestación frecuente y precoz.
+O Es característica una pérdida sensitiva distal con nivel.
+O En la parálisis pseudobulbar se da labilidad emocional y llanto incontrolado.
+O La incontinencia de esfínteres es un síntoma inicial habitual.
+E La parálisis pseudobulbar (afectación bilateral de la vía corticobulbar, de primera motoneurona) produce disartria espástica, disfagia, reflejo maseterino exaltado y afecto pseudobulbar: risa o llanto incontrolados y desproporcionados, con labilidad emocional. En la ELA se respetan la motilidad ocular, la sensibilidad y los esfínteres.
+W Reconstruida: en el original solo aparecía la opción correcta; los distractores son de elaboración propia.
+--- 7|A|ng|rec
+Q Paciente con episodios de movimientos anómalos (automatismos) tras los que pierde el contacto con el medio, tarda un rato en recuperarse y no recuerda lo ocurrido. ¿Qué tipo de crisis presenta con mayor probabilidad?
+O Crisis focal con alteración de la conciencia del lóbulo temporal.
+O Ausencia típica.
+O Crisis focal sin alteración de la conciencia.
+O Síncope convulsivo.
+E Automatismos con desconexión del medio, recuperación lenta (periodo postcrítico) y amnesia del episodio son típicos de una crisis focal temporal con alteración de la conciencia. La ausencia típica dura segundos, sin postcrisis. En la crisis focal sin alteración de la conciencia el paciente recuerda el episodio. El síncope convulsivo tiene un pródromo presincopal y una recuperación rápida.
+W Reconstruida: en el original solo constaban la descripción resumida y la opción correcta.
+--- 8|A|ng|rec
+Q Señale la falsa sobre la demencia vascular:
+O La demencia vascular de pequeño vaso produce deterioro cortical.
+O Un único infarto estratégico (por ejemplo, talámico o del giro angular) puede producir demencia.
+O La enfermedad de Binswanger se asocia a hipertensión arterial y leucoaraiosis extensa.
+O El CADASIL es una forma hereditaria de demencia vascular (gen NOTCH3).
+E La enfermedad de pequeño vaso (lagunas, leucoaraiosis) produce un perfil SUBCORTICAL: enlentecimiento psicomotor, disfunción ejecutiva y de la atención, apatía y alteración de la marcha y de los esfínteres, con la memoria relativamente preservada. El deterioro de tipo cortical (afasia, apraxia, agnosia) es propio de los infartos corticales grandes y de la EA.
+W Reconstruida: en el original solo aparecía la opción correcta; los distractores son de elaboración propia.
+--- 9|D|ng|rec
+Q Paciente con paraparesia, signo de Babinski bilateral, pérdida de la sensibilidad vibratoria y posicional en miembros inferiores y reflejos aquíleos abolidos. ¿Qué etiología sospecharía en primer lugar?
+O Esclerosis lateral amiotrófica.
+O Síndrome de Guillain-Barré.
+O Infarto medular de la arteria espinal anterior.
+O Déficit de vitamina B12.
+E Degeneración combinada subaguda por déficit de B12: afectación de cordones posteriores (ataxia sensitiva, pérdida vibratoria y propioceptiva) y laterales (paraparesia, Babinski), a menudo con neuropatía asociada (aquíleos abolidos). La ELA no tiene clínica sensitiva, el Guillain-Barré no da Babinski, y el infarto espinal anterior respeta los cordones posteriores.
+W Reconstruida: en el original el caso estaba abreviado ("paraparesia, Babinski bilateral...") y solo figuraba la respuesta; se han añadido datos típicos del cuadro para que la pregunta tenga una única respuesta.
+--- 10|A|ng|rec
+Q Mujer con ataques muy frecuentes (más de 5 al día) de dolor orbitario unilateral muy intenso, de 2 a 30 minutos de duración, con lagrimeo y rinorrea ipsilaterales (hemicránea paroxística). ¿Cuál es el tratamiento de elección?
+O Indometacina.
+O Oxígeno a alto flujo.
+O Lamotrigina.
+O Carbamazepina.
+E @N23-20
+W Reconstruida: en el original solo constaban "descripción de una hemicránea paroxística" y la respuesta.
+--- 11|C|ng|rec
+Q Señala la verdadera:
+O La ataxia cerebelosa empeora de forma marcada al cerrar los ojos.
+O La ataxia sensitiva se debe a lesiones del vermis cerebeloso.
+O La ataxia sensitiva empeora sin referencia visual.
+O En la ataxia sensitiva la sensibilidad propioceptiva está conservada.
+E La ataxia sensitiva (lesión de cordones posteriores, raíces o nervios: B12, tabes, neuropatías) depende de la información visual para compensar la propiocepción perdida, así que empeora al cerrar los ojos o en la oscuridad (Romberg positivo). La cerebelosa no empeora de forma significativa sin visión.
+W Reconstruida: en el original solo aparecía la opción correcta; los distractores son de elaboración propia.
+--- 12|C|ng
+Q Paciente con esclerosis múltiple tratado con natalizumab, que presenta un cuadro neurológico nuevo, y en la RM se observan lesiones multifocales. Se tratará de:
+O Progresión de la EM.
+O Reacción al tratamiento.
+O Leucoencefalopatía multifocal progresiva por virus JC.
+O Mielopatía por HTLV-1.
+E El natalizumab (anti-integrina α4) se asocia a leucoencefalopatía multifocal progresiva por reactivación del virus JC. El riesgo es mayor con serología anti-VJC positiva (índice alto), más de 2 años de tratamiento e inmunosupresión previa. Ante clínica subaguda nueva (cognitiva, motora, visual) con lesiones multifocales de sustancia blanca: suspender el fármaco y hacer PCR de virus JC en LCR.
+--- 13|A|cl|rec
+Q Tenista de 35 años que, tras un partido, presenta dolor cervical y periorbitario izquierdo junto con ptosis y miosis del ojo izquierdo (síndrome de Horner). ¿Qué estructura se habrá lesionado con mayor probabilidad?
+O Arteria carótida interna izquierda (disección).
+O Nervio oculomotor izquierdo (III par).
+O Raíz C5 izquierda.
+O Seno cavernoso derecho.
+E Un síndrome de Horner doloroso (cervicalgia o cefalea periorbitaria) tras un esfuerzo o un movimiento brusco del cuello en una persona joven es una disección de la carótida interna hasta que se demuestre lo contrario: el hematoma mural lesiona el plexo simpático pericarotídeo (Horner posganglionar). Hay riesgo de ictus, así que se necesita estudio vascular urgente. El III par produce ptosis con midriasis, no con miosis, y la vía simpática no sale por C5.
+W Reconstruida: en el original solo constaba "caso de un tenista con un Horner, ¿qué se había lesionado?", sin opciones ni respuesta. Pregunta completada y respondida por Claude.
+--- 14|A|ng|rec
+Q Señala la verdadera en cuanto a la miastenia gravis:
+O Debilidad fluctuante con empeoramiento vespertino.
+O Son frecuentes los síntomas sensitivos distales.
+O Los reflejos osteotendinosos están característicamente abolidos.
+O La musculatura ocular extrínseca suele respetarse.
+E La MG produce debilidad fluctuante y fatigable que empeora a lo largo del día y con el esfuerzo. La musculatura ocular (ptosis, diplopía) es la más afectada al inicio. No hay síntomas sensitivos y los reflejos son normales.
+W Reconstruida: en el original solo aparecía la opción correcta; los distractores son de elaboración propia.
+--- 15|C|ng|rec
+Q ¿Cuál no es criterio de alarma de una cefalea?
+O Cefalea que aparece con el ortostatismo.
+O Cefalea que despierta por la noche.
+O Cefalea pulsátil de lateralidad alternante que aparece entre los 20 y los 30 años.
+O Cefalea explosiva precipitada por la actividad sexual.
+E @N20M-5
+W Reconstruida: en el original solo se conservaban "Despierta por la noche" y "Pulsátil unilateral…" (la marcada). Se ha completado con la redacción de la pregunta equivalente de 2020. Ojo: una cefalea estrictamente unilateral, siempre del mismo lado, sí es un signo de alarma.
+--- 16|C|ng|rec
+Q En una arteriografía se observa una oclusión de la arteria cerebral media izquierda. ¿Qué signo NO aparecerá?
+O Afasia.
+O Hemiparesia derecha.
+O Oftalmoplejía internuclear.
+O Hemianopsia homónima derecha.
+E La oclusión de la ACM izquierda (hemisferio dominante) produce afasia, hemiparesia y hemihipoestesia derechas, hemianopsia homónima derecha y desviación de la mirada hacia la izquierda. La oftalmoplejía internuclear se debe a una lesión del fascículo longitudinal medial en el tronco (EM, infarto pontino), territorio vertebrobasilar.
+W Reconstruida: en el original solo aparecía la opción correcta (la imagen no está en el PDF); los distractores son de elaboración propia.
+--- 17|B|ng|rec
+Q Respecto al estudio diagnóstico del ictus isquémico y del AIT, señale la falsa:
+O La TC craneal urgente permite descartar una hemorragia.
+O El estudio de las arterias cerebrales extra e intracraneales es poco útil en el diagnóstico.
+O El ECG y la monitorización cardiaca buscan una fibrilación auricular paroxística.
+O La RM con secuencia de difusión es más sensible que la TC para detectar isquemia aguda.
+E El estudio de los vasos extra e intracraneales (eco-Doppler, angio-TC, angio-RM) es fundamental: identifica la estenosis carotídea sintomática (que puede requerir revascularización), las oclusiones de gran vaso (candidatas a trombectomía), las disecciones y la ateromatosis intracraneal, y orienta la etiología y la prevención secundaria.
+W Reconstruida: en el original solo aparecía la opción correcta, sin contexto; el enunciado y los distractores son de elaboración propia.
+--- 18|D|ng|rec
+Q ¿Qué no aparece en la lesión de primera motoneurona?
+O Reflejo cutáneo plantar extensor.
+O Hiperreflexia.
+O Espasticidad.
+O Fasciculaciones.
+E @N18-13
+W Reconstruida: en el original solo aparecía la opción correcta.
+--- 19|A|ng|rec
+Q Paciente con diagnóstico de epilepsia que planea quedarse embarazada. ¿Qué antiepilépticos son menos teratógenos?
+O Lamotrigina y levetiracetam.
+O Valproato y lamotrigina.
+O Topiramato y levetiracetam.
+O Lamotrigina y topiramato.
+E @N23-16
+W Reconstruida: en el original solo aparecía la opción correcta. Las demás proceden de la misma pregunta de dic 2023.
+--- 20|C|ng|rec
+Q Paciente que entra a consulta, le da la mano y le cuesta soltarla. ¿Qué sospecha?
+O Dermatomiositis.
+O Polineuropatía.
+O Enfermedad de Steinert.
+O Infarto lacunar, síndrome disartria-mano torpe.
+E @N18-29
+W Reconstruida: en el original solo aparecía la opción correcta. Las demás proceden de la misma pregunta de 2018.
+--- 21|A|ng|rec
+Q Señalar cuál de los siguientes signos es menos indicativo de una localización cortical:
+O Hemiparesia braquio-crural izquierda.
+O Hemianopsia homónima izquierda.
+O Hemiasomatoagnosia izquierda.
+O Desviación conjugada de la mirada hacia la derecha.
+E Una hemiparesia braquiocrural puede deberse a una lesión en cualquier punto de la vía piramidal (corona radiada, cápsula interna, tronco), así que localiza poco. La hemianopsia homónima, la hemiasomatoagnosia (parietal no dominante) y la desviación conjugada de la mirada (campo ocular frontal) orientan a una lesión hemisférica cortical.
+W Reconstruida: en el original solo aparecía la opción correcta; los distractores siguen el modelo de las preguntas de 2018 y dic 2023.
+--- 22|D|ng|rec
+Q Señalar la falsa sobre el deterioro cognitivo leve (DCL):
+O El DCL amnésico tiene mayor riesgo de evolucionar a enfermedad de Alzheimer.
+O En el DCL se conserva la autonomía para las actividades de la vida diaria.
+O El deterioro cognitivo leve no amnésico es frecuente en la depresión en ancianos.
+O El deterioro cognitivo leve es irreversible y propio del envejecimiento.
+E El DCL no es envejecimiento normal: es un deterioro mayor del esperable para la edad, sin pérdida de autonomía. Puede ser reversible (depresión, fármacos, déficits vitamínicos, hipotiroidismo, apnea del sueño) y una parte de los pacientes vuelve a la normalidad. El subtipo amnésico tiene mayor riesgo de progresar a EA.
+W Reconstruida: en el original solo constaban dos opciones (C y D, la marcada); A y B son de elaboración propia.
+--- 23|B|ng|rec
+I img1|TC craneal simple
+Q Mujer de 75 años con un ictus isquémico agudo de 60 minutos de evolución (preferencia ocular izquierda, afasia global y hemiplejia derecha), con la TC que se muestra. ¿Qué habría que hacer antes de decidir el tratamiento de reperfusión?
+O No son necesarias más exploraciones.
+O Angiografía cerebral por TC.
+O TC cerebral de perfusión.
+O RM cerebral incluyendo secuencia gradiente-eco.
+E @N18-2
+W Reconstruida: en el original solo constaban "ictus isquémico (en imagen)" y la respuesta (angiografía). Se ha completado con la pregunta equivalente de 2018 y su imagen.
+--- 24|B|ng|rec
+Q Paciente con enfermedad de Parkinson: todo nos haría dudar del diagnóstico, menos:
+O Ausencia de respuesta a L-dopa.
+O Asimetría de los síntomas.
+O Incontinencia urinaria u ortostatismo frecuentes.
+O Inestabilidad postural con caídas frecuentes.
+E @N18-19
+W Reconstruida: en el original solo aparecía la opción correcta. Las demás proceden de la misma pregunta de 2018.
+--- 25|B|ng|rec
+Q Anciano alcohólico y desnutrido que presenta clínica de encefalopatía de Wernicke. ¿Qué haríamos en primer lugar?
+O Glucosmón o suero glucosado al 10% por el estado nutricional.
+O Administrar tiamina parenteral.
+O Vitamina B12 parenteral.
+O Inmunoglobulinas endovenosas.
+E @N18-25
+W Reconstruida: en el original solo aparecía la opción correcta. Las demás proceden de la misma pregunta de 2018.
+--- 26|C|ng|rec
+Q Respecto al tratamiento endovascular del ictus isquémico, señalar la falsa:
+O La selección de los pacientes en ventana prolongada (hasta 24 h) se basa en demostrar tejido rescatable con neuroimagen avanzada.
+O El beneficio del tratamiento endovascular es menor cuanto más extensos son los signos precoces de infarto (ASPECTS bajo).
+O Hay que esperar a la respuesta del tratamiento trombolítico antes del tratamiento endovascular.
+O Cuanto mejor es la circulación colateral, más tejido rescatable y más lenta la progresión a infarto.
+E @N18-26
+W Reconstruida: en el original solo aparecía la opción correcta. Las demás proceden de la misma pregunta de 2018.
+--- 27|D|ng|rec
+Q Respecto a los biomarcadores de la enfermedad de Alzheimer, señale la falsa:
+O La disminución de Aβ42 en el LCR es un marcador de amiloide.
+O El aumento de tau fosforilada en el LCR es un marcador de tau.
+O La atrofia temporal medial en RM es un marcador de neurodegeneración.
+O El aumento de amiloide en el LCR apoya el diagnóstico.
+E En la EA el péptido β-amiloide (Aβ42, o el cociente Aβ42/40) DISMINUYE en el LCR, porque queda retenido en las placas del parénquima. El aumento de p-tau y la atrofia temporal medial apoyan el diagnóstico.
+W Reconstruida: en el original solo aparecía la opción correcta; los distractores son de elaboración propia.
+--- 28|C|ng|rec
+Q Paciente de 45 años con demencia de 1 año de evolución, antecedentes de migraña y depresión, y leucoencefalopatía en la neuroimagen. ¿Qué prueba solicitaría?
+O Punción lumbar para estudiar amiloide y tau.
+O Genotipo de APOE.
+O Estudio del gen NOTCH3.
+O Estudio del gen de la progranulina.
+E Adulto joven o de mediana edad con migraña (sobre todo con aura), trastornos del ánimo, ictus o deterioro cognitivo y leucoencefalopatía (característica en polos temporales anteriores y cápsula externa): CADASIL. Se confirma con el estudio del gen NOTCH3 (cromosoma 19) o con biopsia cutánea (material osmiófilo granular).
+W En el original constaban tres opciones (A, C y D); la B es de elaboración propia.
+--- 29|D|ng|rec
+Q Paciente con habla fluente, jergafasia, mala comprensión, disnomia y que no repite. ¿Qué tipo de afasia presenta?
+O Afasia de Broca.
+O Afasia de conducción.
+O Afasia transcortical motora.
+O Afasia de Wernicke.
+E Afasia de Wernicke (giro temporal superior posterior izquierdo): habla fluente con parafasias y jergafasia, comprensión muy alterada, repetición alterada, anomia y anosognosia del déficit. La de Broca no es fluente; en la de conducción la comprensión es buena; la transcortical motora no es fluente y la repetición está conservada.
+W En el original constaban dos opciones (A y D); B y C son de elaboración propia.
+--- 30|B|ng
+Q ¿Qué no nos hace pensar en una neuropatía motora multifocal con bloqueos de la conducción?
+O No déficit sensitivo.
+O Reflejo estilorradial exaltado.
+O Reflejo cutáneo plantar flexor bilateral.
+O Respuesta a inmunoglobulinas.
+E La neuropatía motora multifocal produce debilidad asimétrica, de predominio distal en miembros superiores y con distribución por nervios, sin déficit sensitivo, con bloqueos de la conducción motora, anticuerpos anti-GM1 IgM y buena respuesta a las inmunoglobulinas IV. Es una neuropatía periférica: los reflejos están disminuidos o normales y el plantar es flexor. Un reflejo exaltado (signo de primera motoneurona) orienta a ELA.
+
+########## N23 ##########
+@@ N23
+--- 1|A|of
+Q Mujer de 80 años con antecedentes de hipertensión arterial y diabetes mellitus que presenta de forma brusca una alteración del lenguaje. A su llegada al hospital se objetiva una FA no conocida y en la exploración presenta habla con fluencia empobrecida, incapacidad para nombrar objetos sencillos, no repite y es capaz de comprender órdenes sencillas. Semiológicamente presenta un cuadro compatible con:
+O Afasia de Broca.
+O Afasia de conducción.
+O Afasia transcortical sensitiva.
+O Afasia de Wernicke.
+E Habla no fluente, anomia, repetición alterada y comprensión relativamente conservada: afasia de Broca (opérculo frontal inferior izquierdo, división superior de la ACM, aquí probablemente embólica por FA). La de Wernicke es fluente con mala comprensión; la de conducción, fluente con buena comprensión y repetición muy alterada; la transcortical sensitiva, fluente, con mala comprensión y repetición conservada.
+--- 2|A|of
+Q En la exploración de los reflejos de tronco-encéfalo en los pacientes en coma, la siguiente asociación es correcta:
+O Reflejo fotomotor - nivel mesencefálico.
+O Reflejo oculocefálico - nivel mesencefálico.
+O Reflejo nauseoso - nivel protuberancial.
+O Reflejo corneal - nivel bulbar.
+E @N18-24
+--- 3|A|of
+Q Señale la opción incorrecta respecto a la Miastenia Gravis:
+O La timectomía no es beneficiosa en paciente con Miastenia Gravis generalizada y anticuerpos antirreceptor de acetilcolina positivos.
+O Hay que tener especial precaución en pacientes con Miastenia Gravis y anticuerpos antiMUSK positivos cuando se pauta tratamiento con piridostigmina.
+O La piridostigmina es el tratamiento sintomático para la Miastenia Gravis con un efecto más rápido.
+O Las inmunoglobulinas endovenosas y la plasmaféresis son el tratamiento de elección para las crisis miasténicas.
+E La timectomía SÍ es beneficiosa en la MG generalizada con anti-RACh positivos, aunque no haya timoma (ensayo MGTX), sobre todo en menores de 65 años. En la MG anti-MuSK la piridostigmina se tolera peor (hipersensibilidad colinérgica) y es menos eficaz. La piridostigmina es el tratamiento sintomático de acción más rápida, y las inmunoglobulinas IV y la plasmaféresis son de elección en la crisis miasténica.
+--- 4|C|of
+Q Paciente de 80 años, con dislipemia, sin otros factores de riesgo vascular conocidos, con un cuadro de deterioro cognitivo de un año de evolución, quien de manera brusca el día del ingreso presenta una hemiparesia derecha. Se activa código ictus y se traslada a su hospital de referencia, donde a su llegada se objetiva exploración neurológica con debilidad faciobraquiocrural derecha (escala NIHSS 8) y se realiza TC craneal que muestra una hemorragia frontal lobar izquierda. ¿Cuál de los siguientes es el diagnóstico más probable?
+O Infarto cerebral en territorio de arteria cerebral anterior, con transformación hemorrágica.
+O Hemorragia intracerebral espontánea asociada a hipertensión no conocida previamente.
+O Hemorragia intracerebral espontánea asociada a angiopatía amiloidea.
+O Hemorragia intracerebral espontánea por metástasis cerebrales.
+E Una hemorragia LOBAR en un paciente de 80 años con deterioro cognitivo previo y sin HTA orienta a angiopatía amiloide cerebral (depósito de β-amiloide en los vasos corticales y leptomeníngeos). La RM puede mostrar microhemorragias lobares y siderosis superficial (criterios de Boston). La hemorragia hipertensiva suele ser profunda.
+--- 5|D|of
+Q Uno de los siguientes tratamientos sintomáticos de la migraña actúa como antagonista del CGRP:
+O Lasmiditán.
+O Eletriptán.
+O Dexketoprofeno.
+O Ubrogepant.
+E Los gepantes (ubrogepant, rimegepant) son antagonistas del receptor del CGRP de pequeño tamaño, útiles en la crisis (y el rimegepant también en la prevención). El lasmiditán es un ditán (agonista 5-HT1F), el eletriptán un triptán (agonista 5-HT1B/1D) y el dexketoprofeno un AINE.
+--- 6|B|of
+Q Un estudiante de 19 años sufre una primera crisis tónico-clónica generalizada mientras estaba tumbado en el sofá. La exploración neurológica es normal. En la anamnesis dirigida nos dice que esos días había dormido menos horas porque estaba de exámenes y que a veces, por las mañanas, tiene sacudidas en los brazos al coger la taza del desayuno. Su EEG muestra descargas de puntas y polipunta-onda generalizadas. Señale la respuesta INCORRECTA:
+O Probablemente la RM craneal sea normal.
+O No iniciaría tratamiento por ser una primera crisis.
+O El diagnóstico más probable es una epilepsia mioclónica juvenil.
+O Iniciaría tratamiento con valproato.
+E Epilepsia mioclónica juvenil: adolescente con mioclonías matutinas (sacudidas al coger la taza), crisis tónico-clónicas favorecidas por la privación de sueño, polipunta-onda generalizada en el EEG y RM normal. Aunque sea la primera crisis tónico-clónica, ya existe un síndrome epiléptico con alto riesgo de recurrencia, así que se trata. El valproato es el fármaco más eficaz (en mujeres en edad fértil se prefiere levetiracetam o lamotrigina).
+--- 7|C|of
+Q ¿En cuál de las cefaleas trigémino-autonómicas la duración de los ataques de dolor es menor?
+O Cefalea en acúmulos.
+O Hemicránea paroxística.
+O SUNCT.
+O Hemicránea continua.
+E @N20-25
+--- 8|D|of
+Q Varón 15 años, clínica progresiva en días de parestesias ascendentes desde pies hasta brazos, con paresia de 4 extremidades. En RM cervical se observa una lesión centromedular, extensa, de 4 cuerpos vertebrales, con edema. ¿Pensarías en un primer episodio de esclerosis múltiple?
+O No, es muy joven.
+O No, la clínica no suele ser ascendente.
+O Sí, es lo más probable, por frecuencia.
+O No, la lesión medular es demasiado extensa.
+E @N21-21
+--- 9|B|of
+Q Ante un brote de esclerosis múltiple, refractario a tratamiento con corticoides y muy discapacitante, ¿qué opción propone como mejor alternativa?
+O No podemos hacer nada más, solo esperar a que el corticoide haga su efecto.
+O Recambio plasmático terapéutico (plasmaféresis).
+O Inmunosupresor a altas dosis endovenoso.
+O Terapia de rehabilitación intensiva.
+E @N18-15
+--- 10|C|of
+Q Mujer de 64 años, que acude al servicio de urgencias por cuadro de confusión-alteración del comportamiento de 3 días de evolución, asociado a fiebre de hasta 38,3 °C. Se realiza TC craneal por deterioro del nivel de consciencia que muestra una lesión hipodensa temporal derecha. Usted iniciaría tratamiento urgentemente con:
+O Dexametasona i.v.
+O Metilprednisolona 1 gramo i.v.
+O Aciclovir i.v.
+O Heparina sódica i.v.
+E Fiebre, alteración conductual y lesión temporal: encefalitis herpética hasta que se demuestre lo contrario. Se inicia aciclovir IV (10 mg/kg cada 8 h) de inmediato y de forma empírica, sin esperar a la PCR del LCR, porque el retraso empeora el pronóstico.
+--- 11|D|of
+Q Un varón de 21 años comienza con un cuadro psiquiátrico consistente en alucinaciones, alteraciones conductuales y episodios de catatonía. En unos días se añade al cuadro un déficit de memoria y discinesias orales y al décimo día comienza con crisis convulsivas. ¿Cuál de las siguientes pruebas daría más información para el diagnóstico?
+O RM cerebral con espectroscopia.
+O EEG de larga duración con vídeo-EEG.
+O Realizar un ciclo de tratamiento con metilprednisolona a dosis altas para valorar respuesta.
+O Estudio en LCR y suero de autoanticuerpos autoinmunes específicos.
+E Un joven con clínica psiquiátrica (alucinaciones, catatonía), alteración de la memoria, discinesias orofaciales y crisis: encefalitis anti-receptor de NMDA. El diagnóstico se basa en detectar anticuerpos anti-NMDAR en el LCR (más sensible) y en el suero. En mujeres hay que buscar un teratoma ovárico. La RM y el EEG apoyan, pero son inespecíficos.
+--- 12|A|of
+Q Paciente que presenta a los 3 meses de edad una crisis convulsiva generalizada en relación con cuadro febril. Evoluciona con retraso en el desarrollo psicomotor y crisis convulsivas mal controladas. Las crisis aparecen sobre todo en relación con procesos febriles, aunque no siempre. A los 4 años ya había ingresado en UCI por dos episodios de estatus epiléptico. El estudio genético muestra una mutación del gen SCN1A y se diagnostica de síndrome de Dravet. Señale de los siguientes fármacos para el control de las crisis convulsivas, cuál está contraindicado en este paciente.
+O Carbamazepina.
+O Valproato.
+O Fenfluramina.
+O Cannabidiol.
+E En el síndrome de Dravet (pérdida de función del canal de sodio Nav1.1 de las interneuronas inhibitorias, por mutación de SCN1A) están contraindicados los bloqueantes de canales de sodio (carbamazepina, oxcarbazepina, lamotrigina, fenitoína), que agravan las crisis. Valproato, clobazam, estiripentol, fenfluramina y cannabidiol están indicados.
+--- 13|A|of
+Q Mujer de 75 años con antecedentes de hipertensión arterial y buena calidad de vida. Es traída a Urgencias por un cuadro de 60 minutos de evolución consistente en preferencia ocular izquierda, afasia global y hemiplejia derecha. Se realiza una TC cerebral urgente que muestra como único hallazgo un sutil borramiento del núcleo lenticular izquierdo. Con la información de la que dispone, indique la opción correcta respecto a la estrategia de reperfusión cerebral:
+O Ya es candidata a trombólisis endovenosa.
+O Ya es candidata a tratamiento endovascular.
+O Ya es candidata a tratamiento de reperfusión combinado.
+O No se puede establecer aún ninguna indicación.
+E A los 60 minutos, con una TC sin hemorragia ni signos extensos de infarto y sin contraindicaciones, ya cumple criterios de trombólisis IV, que no necesita más pruebas de imagen. Para indicar tratamiento endovascular o combinado hay que demostrar antes una oclusión de gran vaso con angio-TC. Compárese con 2018, donde se preguntaba qué prueba falta (angio-TC).
+--- 14|C|of
+Q ¿Cuál de los siguientes NO es un biomarcador de la enfermedad de Alzheimer?
+O Atrofia temporal medial en resonancia magnética.
+O PET de amiloide positivo.
+O Polimorfismo ApoE E4 en homocigosis (E4/E4).
+O Aumento de proteína Tau hiperfosforilada.
+E @N21-8
+--- 15|B|of
+Q Mujer de 30 años, pérdida de visión bilateral secuencial, con dolor, progresiva en días. Selecciona la incorrecta.
+O La anamnesis debe incluir forzosamente antecedentes infecciosos o vacunales.
+O Le haría una RM cerebral como primera exploración.
+O Pediría una valoración oftalmológica como primera exploración.
+O Es más probable que esté en contexto de una MOGAD que de una esclerosis múltiple.
+E @N21-22
+--- 16|A|of
+Q Paciente con diagnóstico de epilepsia que planea quedarse embarazada. Según los datos disponibles hasta ahora, ¿qué fármacos antiepilépticos son los menos teratógenos?
+O Lamotrigina y levetiracetam.
+O Valproato y lamotrigina.
+O Topiramato y levetiracetam.
+O Lamotrigina y topiramato.
+E Según los registros de embarazo (EURAP, NAAPR), lamotrigina y levetiracetam tienen las tasas más bajas de malformaciones mayores (2-3%, parecidas a las de la población general). El valproato es el más teratógeno (alrededor del 10%, además de efectos sobre el neurodesarrollo), y el topiramato aumenta el riesgo de fisuras orales y de bajo peso al nacer.
+--- 17|D|of
+Q Una mujer de 78 años consulta por un cuadro progresivo de un año de evolución consistente en déficit de memoria episódica asociado a dificultad para evocar las palabras y leve desorientación temporal. La valoración neuropsicológica muestra puntuaciones límite entre la normalidad y el deterioro cognitivo. Los estudios analíticos básicos, la vitamina B12 y la TSH son normales. El TC cerebral es normal. ¿Cuál de las siguientes es una información esencial para realizar un diagnóstico sindrómico?
+O Antecedentes familiares de demencia.
+O Resonancia magnética cerebral.
+O Estudio de biomarcadores en LCR.
+O Información funcional para determinar el grado de autonomía.
+E @N21-10
+--- 18|B|of
+Q Una de estas características clínicas nos hará sospechar una parálisis supranuclear progresiva:
+O Temblor de reposo simétrico.
+O Alteración precoz de los reflejos posturales.
+O Hipotensión ortostática.
+O Trastorno de conducta de sueño REM.
+E Parálisis supranuclear progresiva: parkinsonismo simétrico de predominio axial, inestabilidad postural con caídas hacia atrás precoces (en el primer año), parálisis supranuclear de la mirada vertical (sobre todo hacia abajo), disfunción frontal y mala respuesta a levodopa. El temblor de reposo, la hipotensión ortostática y el trastorno de conducta del sueño REM orientan más a enfermedad de Parkinson o a atrofia multisistémica.
+--- 19|D|of
+Q Paciente de 32 años que describe desde hace unos 6 meses episodios de un minuto de duración consistentes en sensación de mareo, malestar gástrico y "déjà vu"; algunos de estos episodios se siguen de unos momentos de falta de respuesta y actitud distónica de miembro superior izquierdo. Cuando se recupera de estos episodios, nota que ha perdido parte de lo que sucede a su alrededor o de la conversación que estaba manteniendo. Respecto a estos episodios señale la opción FALSA:
+O El EEG no muestra alteraciones en muchos de estos casos.
+O Está indicado el inicio de tratamiento antiepiléptico.
+O En estos casos con frecuencia la RM muestra lesión en el lóbulo temporal.
+O La principal sospecha diagnóstica son ausencias típicas.
+E Son crisis focales del lóbulo temporal (aura epigástrica, déjà vu) que a veces evolucionan a alteración de la conciencia con distonía del miembro superior contralateral. El EEG intercrítico puede ser normal, la RM muestra con frecuencia una lesión temporal (esclerosis mesial) y está indicado tratar porque las crisis se repiten. No son ausencias típicas, que duran segundos, sin aura, con punta-onda generalizada a 3 Hz.
+--- 20|A|of
+Q Mujer de 40 años que consulta por aproximadamente 20 episodios al día de dolor intenso periocular izquierdo de 15 minutos de duración, acompañado de intenso lagrimeo y rinorrea. Su exploración neurológica y resonancia magnética cerebral son normales. El tratamiento de elección sería:
+O Indometacina.
+O Lamotrigina.
+O Verapamilo.
+O Prednisona.
+E Hemicránea paroxística: más frecuente en mujeres, con ataques de 2-30 minutos muy frecuentes (más de 5 al día) y síntomas autonómicos ipsilaterales. Responde de forma absoluta a la indometacina, y esa respuesta forma parte del criterio diagnóstico. La lamotrigina es para el SUNCT, y el verapamilo y la prednisona para la cefalea en racimos.
+--- 21|B|of
+Q En un paciente diagnosticado de Enfermedad de Parkinson hace un año, todos los siguientes síntomas nos harían dudar del diagnóstico EXCEPTO uno de ellos:
+O Ausencia de respuesta a L-dopa.
+O Asimetría de los síntomas.
+O Incontinencia urinaria u ortostatismo frecuentes.
+O Inestabilidad postural con caídas frecuentes.
+E @N18-19
+--- 22|B|of
+Q ¿Cuál de los siguientes no esperaría encontrar en un paciente con ataxia cerebelosa?
+O Inestabilidad estando sentado.
+O Signo de Romberg presente.
+O Inestabilidad en bipedestación.
+O Inestabilidad durante la marcha.
+E La ataxia cerebelosa produce inestabilidad sentado (ataxia de tronco, vermis), de pie y al caminar (base de sustentación ampliada), que NO empeora de forma significativa al cerrar los ojos: el Romberg es negativo. Un Romberg positivo indica ataxia sensitiva (o vestibular, con lateralización hacia el lado lesionado).
+--- 23|B|of
+Q Respecto a los distintos síndromes medulares, señale la opción falsa:
+O En el síndrome de Brown-Séquard existe afectación de la sensibilidad táctil.
+O En el síndrome de arteria espinal anterior se afecta bilateralmente la sensibilidad epicrítica.
+O El síndrome centromedular se caracteriza por una pérdida suspendida de la sensibilidad térmica y dolorosa.
+O En el síndrome de sección medular completa hay un nivel sensitivo completo de todas las modalidades de la sensibilidad.
+E El síndrome de la arteria espinal anterior produce paraplejia o tetraplejia, pérdida termoalgésica bilateral bajo la lesión y alteración de esfínteres, y RESPETA los cordones posteriores (sensibilidad epicrítica, vibratoria y posicional). En el Brown-Séquard se pierden de forma ipsilateral la táctil fina, la propiocepción y la motilidad, y de forma contralateral la termoalgésica. El síndrome centromedular da una pérdida termoalgésica suspendida, y la sección completa, un nivel de todas las modalidades.
+--- 24|B|of
+Q Paciente de 54 años, sin alergias conocidas, que presenta en domicilio un cuadro de alteración del lenguaje desde el despertar, seguido de un episodio de desconexión medioambiental con rigidez y sacudidas clónicas de las cuatro extremidades. El Servicio de Emergencias Médicas lo encuentra confuso, con baja respuesta a estímulos, temperatura de 38,6 °C, mordedura lingual y relajación esfinteriana. Durante el traslado al hospital, presenta una convulsión generalizada, tras la cual vuelve a quedar con bajo nivel de conciencia y alteración del lenguaje. De las pruebas que se enumeran a continuación, ¿cuál realizaría en primer lugar?
+O Electroencefalograma.
+O TC cerebral.
+O Punción lumbar.
+O RM cerebral.
+E Fiebre, alteración del lenguaje y crisis repetidas con bajo nivel de conciencia: sospecha de encefalitis (VHS). Antes de la punción lumbar se hace una TC cerebral urgente (por la alteración de la conciencia, las crisis y la focalidad) para descartar lesiones con efecto de masa, iniciando a la vez el aciclovir empírico sin demora.
+--- 25|A|of
+Q Respecto a las enfermedades de motoneurona, señale la respuesta incorrecta:
+O La atrofia bulboespinal o enfermedad de Kennedy es una enfermedad de motoneurona hereditaria, con herencia recesiva ligada al cromosoma X, en la que hay una afectación de primera motoneurona.
+O La esclerosis lateral amiotrófica es una enfermedad degenerativa, heterogénea, en la que hay una afectación de primera y segunda motoneurona.
+O En la esclerosis lateral amiotrófica, la forma esporádica es más frecuente que la hereditaria.
+O En la atrofia muscular espinal (AME), un inicio más temprano de los síntomas se correlaciona con mayor gravedad del cuadro clínico.
+E La enfermedad de Kennedy es recesiva ligada al X, pero afecta a la SEGUNDA motoneurona bulbar y espinal (atrofia, fasciculaciones, hiporreflexia), con ginecomastia e hipogonadismo; no a la primera. La ELA afecta a ambas motoneuronas y es esporádica en el 90% de los casos. En la AME, cuanto más precoz es el inicio, más grave es el cuadro.
+--- 26|B|of
+Q Un varón de 76 años consulta por un cuadro clínico de deterioro cognitivo progresivo de dos años de evolución con repercusión funcional clara en las actividades diarias. En la exploración neuropsicológica se aprecia un déficit de memoria episódica leve e importante afectación de la orientación espacial. La exploración neurológica muestra bradicinesia e hipertonía asimétrica de miembros, sin temblor. Recientemente ha comenzado con alucinaciones visuales. ¿Cuál de los siguientes enunciados es falso en relación con su proceso?
+O Realizaría una prueba terapéutica con rivastigmina y levodopa como primera opción.
+O Esperaría encontrar inclusiones de ubicuitina en el cerebro como dato predominante en el estudio patológico.
+O El SPECT cerebral con ioflupano podría aportar información muy relevante para el diagnóstico.
+O La presencia de fluctuaciones y una historia sugestiva de un trastorno de conducta del sueño REM desde 20 años antes contribuiría a hacer un diagnóstico más preciso.
+E Demencia por cuerpos de Lewy: predominio visoespacial y atencional sobre la memoria, parkinsonismo, alucinaciones visuales, fluctuaciones y trastorno de conducta del sueño REM, que puede preceder en años. El DaTSCAN (ioflupano) patológico es un biomarcador indicativo. Se tratan con rivastigmina (cognición y alucinaciones) y levodopa a dosis prudentes. La neuropatología predominante son los cuerpos de Lewy de α-sinucleína; las inclusiones de ubicuitina y TDP-43 son típicas de la degeneración frontotemporal.
+--- 27|D|of
+Q ¿Cuál de los siguientes signos no es característico de la afectación de la primera motoneurona?
+O Reflejo cutáneo plantar extensor.
+O Hiperreflexia.
+O Espasticidad.
+O Fasciculaciones.
+E @N18-13
+--- 28|A|of
+Q En relación con el síndrome de Guillain-Barré es cierto:
+O Su forma de presentación más frecuente en nuestro medio es la variante AIDP (Polineuropatía Inflamatoria Desmielinizante Aguda).
+O En un 50% de los casos no se objetiva la típica disociación albúmino-citológica en el examen del LCR.
+O Suele existir un nivel sensitivo franco en la exploración.
+O El tratamiento con corticoides está indicado en pacientes que no pueden deambular 10 metros sin ayuda.
+E En Europa la forma más frecuente es la AIDP (las axonales, AMAN y AMSAN, predominan en Asia). La disociación albuminocitológica aparece en la gran mayoría a partir de la segunda semana. No hay nivel sensitivo. Los corticoides NO son eficaces: si el paciente no camina 10 metros sin ayuda se trata con inmunoglobulinas IV o plasmaféresis.
+--- 29|D|of
+Q ¿Cuál de las siguientes parejas no está bien planteada?
+O Enfermedad de Alzheimer — Déficit de memoria episódica.
+O Demencia por cuerpos de Lewy — Parkinsonismo.
+O Hidrocefalia a presión normal — Apraxia de la marcha e incontinencia.
+O Enfermedad de Binswanger — Infarto cerebral estratégico.
+E La enfermedad de Binswanger (leucoencefalopatía subcortical arteriosclerótica) es una demencia vascular de PEQUEÑO VASO con afectación difusa de la sustancia blanca e HTA, de curso progresivo; no un infarto estratégico. Las demás parejas son correctas.
+--- 30|B|of
+Q Una paciente de 65 años debutó dos años antes con una apraxia del habla y evolutivamente ha desarrollado un parkinsonismo rígido-acinético de predominio en hemicuerpo derecho con mioclonías sobreimpuestas y fenómeno de mano alienígena o miembro extraño. ¿Qué diagnóstico considera más probable?
+O Enfermedad de Parkinson.
+O Degeneración corticobasal.
+O Enfermedad de Alzheimer.
+O Enfermedad de Huntington.
+E @N18-20
+--- 31|C|of
+Q Una paciente mujer de 25 años acude a la consulta refiriendo pérdida de visión en el ojo izquierdo de dos días de evolución. No tiene factores de riesgo vascular y muestra una agudeza visual de 0,4 en dicho ojo y, en el campo visual, se objetiva un déficit campimétrico centrocecal. Si sospechamos una neuropatía óptica de origen desmielinizante, uno de los siguientes datos no es esperable en este contexto:
+O Dolor con los movimientos oculares.
+O Alteración en la discriminación de los colores.
+O Elevación de la VSG y de la PCR.
+O Fondo de ojo normal.
+E Neuritis óptica desmielinizante: mujer joven con pérdida visual monocular subaguda, dolor con los movimientos oculares, discromatopsia, escotoma central o centrocecal, defecto pupilar aferente y fondo de ojo normal en dos tercios de los casos (neuritis retrobulbar). Una VSG y una PCR elevadas no son esperables: harían pensar en una arteritis de células gigantes (neuropatía óptica isquémica arterítica, en mayores de 50 años).
+W En el original una frase del enunciado era ilegible ("un co tien de riesgo vasivo"); se ha sustituido por "pérdida de visión", que es lo que describe el resto del caso.
+--- 32|B|of
+Q Varón de 30 años que consulta por cefaleas perioculares unilaterales que progresan rápidamente hasta hacerse muy intensas. Las crisis de dolor duran entre 30-60 minutos, ocurren 2-3 veces al día y se acompañan de lagrimeo en el ojo que le duele y rinorrea unilateral. ¿Cuál es el tratamiento preventivo más adecuado?
+O Prednisona oral con retirada en 2-3 meses.
+O Prednisona oral con retirada en un mes, asociada a verapamilo oral a dosis de 80-180 mg cada 8 horas.
+O Carbamazepina a dosis de 600-1200 mg al día.
+O Indometacina a dosis de 50 mg cada 8 horas durante un mes.
+E Cefalea en racimos episódica (varón joven, dolor periocular de 30-60 minutos, varias veces al día, con síntomas autonómicos). La prevención combina un tratamiento de transición, con corticoides orales en pauta corta, y el preventivo de mantenimiento desde el inicio: verapamilo (a dosis altas, con control de ECG). La carbamazepina no es de elección y la indometacina es para las hemicráneas.
+--- 33|A|of
+Q Un paciente de 32 años, diabético en tratamiento con insulina y un buen control de sus cifras de glucemia, acude a su consulta por presentar hormigueo en ambas manos, con sensación de acorchamiento e insensibilidad térmica de instauración progresiva en el curso de 2 semanas. No refiere trastornos visuales, déficit de fuerza, torpeza motora, ni otros síntomas. En la exploración encuentra una anestesia para el dolor y la temperatura en ambas manos y porción distal de los antebrazos; la sensibilidad posicional y la vibratoria están conservadas. No presenta atrofia muscular ni déficit de fuerza. Los reflejos musculares son normales y simétricos. No se observa dismetría, disdiadococinesia ni temblor intencional. El resto de la exploración neurológica es rigurosamente normal. Indique cuál es el diagnóstico más probable en este caso:
+O Neuropatía periférica sensitiva simétrica distal de causa diabética.
+O Lesión compresiva medular cervical.
+O Síndrome del túnel del carpo bilateral.
+O Enfermedad desmielinizante tipo esclerosis múltiple.
+E Hipoestesia termoalgésica distal y simétrica, en guante (manos y parte distal de los antebrazos), con propiocepción, vibración, fuerza y reflejos conservados: afectación de fibra fina. En un diabético, lo más probable es una neuropatía sensitiva de causa diabética. El túnel carpiano se limita al territorio del mediano, sin afectar al antebrazo. La compresión medular daría piramidalismo, y la EM no produce un patrón distal en guante.
+W Clave oficial: A. Ojo: una pérdida termoalgésica disociada en los miembros superiores también debe hacer pensar en una lesión centromedular cervical (siringomielia), que típicamente se distribuye "en esclavina" con arreflexia segmentaria; aquí la distribución distal en guante y los reflejos normales orientan a neuropatía.
+--- 34|C|of
+Q Un hombre de 65 años presenta un dolor en la cara en el territorio de la segunda rama del V par craneal. Es diagnosticado de neuralgia esencial de nervio trigémino. En relación con las características de este cuadro clínico, una de las siguientes afirmaciones no es cierta:
+O El dolor es intenso, de breve duración.
+O Se desencadena por estimular táctilmente la zona afecta.
+O Se asocia habitualmente a hipoestesia de la región malar y abolición de reflejo corneal ipsilateral.
+O El dolor suele respetar el descanso nocturno.
+E En la neuralgia esencial del trigémino la exploración neurológica es NORMAL. La hipoestesia o la abolición del reflejo corneal sugieren una neuralgia sintomática (tumor del ángulo pontocerebeloso, EM) y obligan a hacer una RM. El dolor es intenso y breve, se desencadena al estimular zonas gatillo y suele respetar el sueño.
+--- 35|B|of
+Q Respecto al síndrome de Eaton-Lambert, señale la opción correcta:
+O Los anticuerpos anticanales de calcio actúan a nivel postsináptico.
+O Es necesario descartar patología tumoral, sobre todo a nivel de pulmón.
+O Los pacientes presentan debilidad con fatigabilidad pero nunca asocian síntomas disautonómicos.
+O Es típico en mujeres menores de 30 años.
+E El Eaton-Lambert se debe a anticuerpos contra los canales de calcio dependientes de voltaje tipo P/Q PRESINÁPTICOS. En el 50-60% de los casos es paraneoplásico (carcinoma microcítico de pulmón), por lo que hay que buscar un tumor. Produce debilidad proximal de miembros inferiores que mejora transitoriamente con el ejercicio, hiporreflexia y disautonomía (sequedad de boca, disfunción eréctil). Es más frecuente en varones mayores de 40 años.
+W En el original las opciones b y c aparecían mezcladas ("…sobre todo a nivel de pulmón síntomas disautonómicos" / "…pero nunca asocian"); se han separado según su sentido evidente.
+--- 36|B|of
+Q Varón de 39 años, fumador ocasional, sin antecedentes relevantes personales ni familiares, trabaja como asesor fiscal. Deportista. Consulta porque hace 7 días empezó a notar diplopía binocular en la mirada lateral izquierda y en las últimas 24 h se ha añadido inestabilidad en la marcha. La exploración muestra paresia del VI par craneal izquierdo, hiperreflexia izquierda, Babinski izquierdo y marcha inestable. La resonancia magnética del paciente muestra lesiones en secuencia T2 FLAIR, distribuidas en región periventricular con morfología ovoidea (hasta 9), así como una lesión en pedúnculo cerebeloso izquierdo. La secuencia T1 con contraste muestra captación de alguna de las lesiones supratentoriales. Elija la opción FALSA:
+O Presenta lesiones con diferente grado de actividad, lo cual sugiere diseminación en tiempo.
+O Podríamos indicar ya un tratamiento con un fármaco inmunomodulador.
+O En el diagnóstico diferencial entraría una vasculitis del SNC.
+O Estaría indicado realizar una punción lumbar para estudio de LCR.
+E @N20M-15
+--- 37|B|of
+Q Paciente varón de 65 años, sin alergias conocidas, con antecedentes de diabetes mellitus tipo 2, dislipemia, sobrepeso. Presenta un cuadro brusco de unos 30 minutos de duración con resolución completa espontánea, consistente en dificultad para articular palabras, desviación de comisura labial hacia la derecha, sensación de acorchamiento y torpeza en mano izquierda. Tras insistirle la familia, finalmente consultan a Urgencias del hospital donde Ud. trabaja. Indique la opción que le parece FALSA:
+O El mecanismo de origen más probable de la clínica es la isquemia cerebral focal.
+O Si la TC cerebral urgente descarta lesiones agudas, podemos completar el estudio de forma ambulatoria.
+O Tras la TC cerebral que descarta lesiones agudas, comenzaremos tratamiento antitrombótico lo antes posible.
+O La clínica traduce afectación del hemisferio cerebral derecho.
+E Es un AIT hemisférico derecho: disartria, paresia facial central izquierda (la comisura se desvía a la derecha) y torpeza e hipoestesia de la mano izquierda, de 30 minutos, de mecanismo isquémico. El riesgo de ictus es máximo en los primeros días, así que el estudio vascular y cardiaco debe hacerse de forma urgente en el hospital, no ambulatoria. Tras la TC se inicia la antiagregación cuanto antes.
+--- 38|B|of
+Q El mismo paciente de la pregunta anterior es traído de nuevo a Urgencias al día siguiente, por un cuadro de 2 horas de evolución, consistente en desviación oculocefálica hacia la derecha, hemianopsia homónima izquierda, paresia facial central izquierda, plejia braquial izquierda, paresia crural izquierda 2/5, hemianestesia izquierda, anosognosia, hemiasomatoagnosia izquierda y signo de Babinski izquierdo. De todos estos signos clínicos, el que tiene menor poder para identificar afectación de la corteza cerebral es:
+O Desviación oculocefálica.
+O Hemianestesia.
+O Anosognosia.
+O Hemianopsia homónima.
+E La desviación oculocefálica (campo ocular frontal), la hemianopsia homónima (corteza occipital o radiaciones ópticas), la anosognosia y la asomatognosia (parietal no dominante) señalan afectación cortical. La hemianestesia puede deberse a una lesión talámica, capsular o de las vías del tronco, así que es la que menos localiza en la corteza.
+P 37
+--- 39|D|of
+Q Mujer de 25 años, sin alergias medicamentosas conocidas, sin antecedentes personales, que consulta por un cuadro agudo de pérdida de fuerza y sensibilidad en ambas EEII e incontinencia de esfínteres. La exploración neurológica muestra hallazgos de una paresia 1/5 de extremidad inferior derecha, paresia 2/5 de extremidad inferior izquierda, un nivel sensitivo completo con anestesia de todas las modalidades a nivel de las mamilas, reflejos cutáneo-abdominales abolidos, espasticidad en extremidades inferiores, clonus rotuliano y aquíleo agotables, y reflejo cutáneo-plantar extensor bilateral. ¿Qué diagnóstico de sospecha topográfico-sindrómico establecería?
+O Polineuropatía aguda.
+O Polirradiculoneuropatía aguda.
+O Mielopatía cervical aguda.
+O Mielopatía dorsal aguda.
+E Paraparesia, nivel sensitivo completo a la altura de las mamilas (T4), abolición de los reflejos cutáneo-abdominales, alteración de esfínteres, espasticidad y Babinski: mielopatía dorsal aguda. Los miembros superiores están respetados (no es cervical), y la polineuropatía y la polirradiculopatía no dan nivel sensitivo ni piramidalismo.
+--- 40|D|of
+Q En su familia siempre han sido de buen comer y su madre, cumplidos los 60, quiere empezar a cuidarse. En una revisión rutinaria le han detectado hipertensión arterial y cifras de LDL de 180, iniciándose tratamiento con enalapril y atorvastatina. Al cabo de unos 7-10 días comienza a quejarse de mialgias de predominio en cuádriceps y deltoides, calambres, cierta "flojera" y de que al hacer pis, la orina parece "coca-cola". ¿Qué sospecharía usted?
+O Una miopatía metabólica, probablemente alteración del metabolismo de los lípidos.
+O Una miopatía inflamatoria, por edad, probablemente miositis por cuerpos de inclusión.
+O Una distrofia muscular hereditaria, probablemente una variante tipo Duchenne.
+O Una miopatía tóxica, probablemente secundaria a tratamiento con estatinas.
+E @N18-28
