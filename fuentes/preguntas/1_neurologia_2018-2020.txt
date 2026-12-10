@@ -1,12 +1,12 @@
-=== N25|neuro|Ordinaria 2025|Ord. 2025||Plantilla oficial · 1 pregunta anulada
+=== N25|neuro|Ordinaria 2025|Ord. 2025||Plantilla oficial
 === N23|neuro|Diciembre 2023|Dic 2023|Tipo 1|Plantilla oficial
-=== N22|neuro|Curso 2022-23|2022-23|Tipo 2|Respuesta en negrita · muchas preguntas reconstruidas
-=== N21|neuro|Noviembre 2021|Nov 2021|Parcial|Grupo 2 · corrección de Moodle
-=== N20|neuro|Diciembre 2020|Dic 2020|Tipo 1|Sin plantilla · respuestas razonadas
-=== N20M|neuro|Noviembre 2020|Nov 2020|Moodle|Corrección de Moodle
+=== N22|neuro|Curso 2022-23|2022-23|Tipo 2|Recopiladas por alumnos
+=== N21|neuro|Noviembre 2021|Nov 2021|Parcial|Plantilla oficial
+=== N20|neuro|Diciembre 2020|Dic 2020|Tipo 1|Recopiladas por alumnos
+=== N20M|neuro|Noviembre 2020|Nov 2020|Moodle|Plantilla oficial
 === N18|neuro|Diciembre 2018|Dic 2018|Tipo 2|Plantilla oficial
-=== N18X|neuro|2018|2018|Sueltas|Preguntas sueltas · respuesta en negrita
-=== NST|neuro|Sin fecha|S/F|Sueltas|Preguntas sueltas de un examen tipo 2 · respuestas razonadas
+=== N18X|neuro|2018|2018|Sueltas|Recopiladas por alumnos
+=== NST|neuro|Sin fecha|S/F|Sueltas|Recopiladas por alumnos
 
 ########## N18 ##########
 @@ N18
