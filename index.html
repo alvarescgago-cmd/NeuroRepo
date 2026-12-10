@@ -236,16 +236,6 @@ button:disabled{cursor:not-allowed}
 .exam-opts .check{align-items:flex-start;line-height:1.45}
 .exam-opts .check input{margin-top:2px;flex:none}
 .exam-opts b{color:var(--text);font-weight:600}
-.info{margin:12px 0 0;overflow:hidden}
-.info summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:9px;padding:13px 16px;font-weight:600;font-size:14.5px;color:var(--text-2)}
-.info summary::-webkit-details-marker{display:none}
-.info summary svg{width:18px;height:18px;color:var(--accent);flex:none}
-.info summary::after{content:"";margin-left:auto;width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .15s}
-.info[open] summary::after{transform:rotate(-135deg)}
-.info>div{padding:0 16px 14px;font-size:14px;color:var(--text-2)}
-.info ul{margin:0 0 10px;padding-left:18px}
-.info li{margin:3px 0}
-.info p{margin:0;line-height:1.55}
 .tag-rec{background:var(--warn-soft);color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 35%,transparent)}
 .qfig{margin:-4px 0 18px;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#0b0f16}
 .qfig img{display:block;width:100%;height:auto;max-height:440px;object-fit:contain}
@@ -605,9 +595,6 @@ function homeTemasHTML(seg) {
 function homeExamsHTML(g, seg) {
   const p = temaProgress(g.ids);
   const finalOn = store.get(K_FINAL, false);
-  const srcCount = {}, recCount = { n: 0 };
-  g.ids.forEach(id => { const q = Q.get(id); srcCount[q.s] = (srcCount[q.s] || 0) + 1; if (q.r) recCount.n++; });
-  const legend = SRC_ORDER.filter(s => srcCount[s]).map(s => `<li><b>${srcCount[s]}</b> · ${esc(SRC_LABEL[s])}</li>`).join("");
   const rows = g.exams.map(e => {
     const pe = temaProgress(e.ids);
     return `<button class="tema" type="button" data-exam="${esc(e.id)}">
@@ -639,7 +626,7 @@ function homeExamsHTML(g, seg) {
       <div class="card mode">
         <div class="mode-ico">${I.clip}</div>
         <h2>Por convocatoria</h2>
-        <p>Cada examen completo, en el orden original. O todas las preguntas seguidas, de la más reciente a la más antigua.</p>
+        <p>Cada examen completo, en el orden original, o todas las preguntas seguidas.</p>
         <div class="row">
           <button class="btn" type="button" data-act="goExams">Elegir examen</button>
           <button class="btn btn-ghost" type="button" data-act="exall">Todas (${g.ids.length})</button>
@@ -649,14 +636,7 @@ function homeExamsHTML(g, seg) {
     <div class="card exam-opts">
       <label class="check"><input type="checkbox" id="finalChk" ${finalOn ? "checked" : ""}> <span><b>Modo examen real:</b> corrección solo al final (sin «Ver corrección» pregunta a pregunta)</span></label>
     </div>
-    <details class="card info">
-      <summary>${I.info}<span>De dónde sale cada respuesta</span></summary>
-      <div>
-        <ul>${legend}</ul>
-        <p>${recCount.n ? `<b>${recCount.n}</b> preguntas están marcadas como <span class="tag tag-rec">Reconstruida</span>: en el original solo se conservaba el enunciado o la opción correcta, y las demás opciones se han completado con distractores clínicamente plausibles. ` : ""}Cuando una clave oficial es discutible o contradice a otra convocatoria, la explicación lo indica en una nota.</p>
-      </div>
-    </details>
-    <div class="section-title" id="examsAnchor"><h2>Convocatorias</h2><span>De la más reciente a la más antigua</span></div>
+    <div class="section-title" id="examsAnchor"><h2>Convocatorias</h2></div>
     <div class="blocks"><div class="card block">${rows}</div></div>
     ${footHTML()}`;
 }
