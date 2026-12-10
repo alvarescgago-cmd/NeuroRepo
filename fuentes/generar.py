@@ -16,6 +16,7 @@ from PIL import Image
 BASE = Path(__file__).resolve().parent
 HTML = BASE.parent / "index.html"
 SRC_CODES = {"of", "ng", "md", "eq", "cl", "co", "an"}
+SUBJECT = {"neuro": "Neurología", "nc": "Neurocirugía"}
 LET = "ABCD"
 
 errors = []
@@ -38,13 +39,17 @@ for fn in sorted((BASE / "preguntas").glob("*.txt")):
         where = f"{fn.name}:{ln}"
         if line.startswith("=== "):
             close_q()
+            # === ID|grupo|Fecha|Fecha corta|Modelo|Descripción  ->  nombre uniforme "Asignatura · Fecha · Modelo"
             parts = [p.strip() for p in line[4:].split("|")]
             if len(parts) != 6: err(f"{where} cabecera de examen mal formada (deben ser 6 campos)"); continue
-            eid, grp, title, short, code, sub = parts
+            eid, grp, fecha, corta, modelo, sub = parts
             if eid in exams: err(f"{where} examen duplicado {eid}")
-            if grp not in ("neuro", "nc"): err(f"{where} grupo desconocido {grp} (neuro | nc)")
-            exams[eid] = {"id": eid, "g": grp, "name": title, "short": short, "sub": sub, "ids": []}
-            codes[eid] = code
+            if grp not in SUBJECT: err(f"{where} grupo desconocido {grp} (neuro | nc)"); continue
+            name = " · ".join([SUBJECT[grp], fecha] + ([modelo] if modelo else []))
+            short = " · ".join([corta] + ([modelo] if modelo else []))
+            exams[eid] = {"id": eid, "g": grp, "name": name, "short": short, "sub": sub, "ids": [],
+                          "t": " · ".join([fecha] + ([modelo] if modelo else []))}
+            codes[eid] = (corta, modelo)
             exam_order.append(eid)
         elif line.startswith("@@ "):
             close_q()
@@ -156,7 +161,8 @@ for q in questions:
     if q["img"]: d["img"] = q["img"]
     if q["p"]: d["p"] = q["p"]
     out_q.append(d)
-for e in exams.values(): e["code"] = codes[e["id"]]
+for e in exams.values():
+    e["code"], e["m"] = codes[e["id"]]
 data = {"exams": [exams[e] for e in exam_order], "questions": out_q, "images": imgs,
         "captions": {k: captions.get(k, "") for k in sorted(imgs)}}
 

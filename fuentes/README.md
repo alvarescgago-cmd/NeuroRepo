@@ -18,10 +18,10 @@ fuentes/
 
 ## Formato
 ```
-=== ID|grupo|Nombre del examen|Etiqueta corta|Código|Descripción
+=== ID|grupo|Fecha|Fecha corta|Modelo|Descripción
 ```
-Declara un examen. `grupo` es `neuro` o `nc`. El orden de las cabeceras es el orden en que aparecen en la web (la más reciente primero). Todas las cabeceras de un grupo deben ir en el mismo archivo, antes que las de otros exámenes posteriores. Ejemplo:
-`=== N25|neuro|Examen Neurología · Convocatoria ordinaria 2025|Neuro ord. 2025|Ord 25|Plantilla oficial`
+Declara un examen. `grupo` es `neuro` o `nc`. El nombre que se ve en la web se construye siempre igual, **Asignatura · Fecha · Modelo** (p. ej. «Neurocirugía · Diciembre 2023 · Tipo 1»); la *fecha corta* y el *modelo* forman la etiqueta de la izquierda. El modelo puede quedar vacío. El orden de las cabeceras es el orden de la lista en la web: de la más reciente a la más antigua y, el mismo día, Tipo 1 antes que Tipo 2. Ejemplo:
+`=== C23A|nc|Diciembre 2023|Dic 2023|Tipo 1|Plantilla oficial`
 
 ```
 @@ ID

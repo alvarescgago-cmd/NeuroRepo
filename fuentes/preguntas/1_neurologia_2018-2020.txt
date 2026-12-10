@@ -1,12 +1,12 @@
-=== N25|neuro|Examen Neurología · Convocatoria ordinaria 2025|Neuro ord. 2025|Ord 25|Plantilla oficial · 1 pregunta anulada
-=== N23|neuro|PMQ Sistema Nervioso · 15 dic 2023 · Test Neurología (Tipo 1)|Neuro dic 2023|Dic 23|Plantilla oficial
-=== N22|neuro|Examen Test Neurología 2022-2023 (Tipo 2)|Neuro 2022-23|22/23|Respuesta en negrita · muchas preguntas reconstruidas
-=== N21|neuro|Parcial Neurología Grupo 2 · 22 nov 2021 (Moodle)|Neuro nov 2021|Nov 21|Corrección de Moodle
-=== N20|neuro|PMQ Sistema Nervioso · 21 dic 2020 · Test Neurología (Tipo 1)|Neuro dic 2020|Dic 20|Sin plantilla · respuestas razonadas
-=== N20M|neuro|Examen Test Neurología · 21 nov 2020 (Moodle)|Neuro nov 2020|Nov 20|Corrección de Moodle
-=== N18|neuro|PMQ Sistema Nervioso · 21 dic 2018 · Test Neurología (Tipo 2)|Neuro dic 2018|Dic 18|Plantilla oficial
-=== N18X|neuro|PMQ Sistema Nervioso 2018 · Preguntas sueltas de Neurología|Neuro 2018 sueltas|2018|Respuesta en negrita
-=== NST|neuro|Preguntas sueltas de otro examen (modalidad Tipo 2)|Sueltas tipo 2|Sueltas|Sin clave · respuestas razonadas
+=== N25|neuro|Ordinaria 2025|Ord. 2025||Plantilla oficial · 1 pregunta anulada
+=== N23|neuro|Diciembre 2023|Dic 2023|Tipo 1|Plantilla oficial
+=== N22|neuro|Curso 2022-23|2022-23|Tipo 2|Respuesta en negrita · muchas preguntas reconstruidas
+=== N21|neuro|Noviembre 2021|Nov 2021|Parcial|Grupo 2 · corrección de Moodle
+=== N20|neuro|Diciembre 2020|Dic 2020|Tipo 1|Sin plantilla · respuestas razonadas
+=== N20M|neuro|Noviembre 2020|Nov 2020|Moodle|Corrección de Moodle
+=== N18|neuro|Diciembre 2018|Dic 2018|Tipo 2|Plantilla oficial
+=== N18X|neuro|2018|2018|Sueltas|Preguntas sueltas · respuesta en negrita
+=== NST|neuro|Sin fecha|S/F|Sueltas|Preguntas sueltas de un examen tipo 2 · respuestas razonadas
 
 ########## N18 ##########
 @@ N18

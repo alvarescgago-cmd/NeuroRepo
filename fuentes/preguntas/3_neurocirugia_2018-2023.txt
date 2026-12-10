@@ -1,10 +1,10 @@
-=== C24B|nc|Ordinaria Neurocirugía 2024-2025 (Tipo 2)|NC 2024-25 T2|24/25 T2|Plantilla oficial
-=== C24A|nc|Ordinaria Neurocirugía 2024-2025 (Tipo 1)|NC 2024-25 T1|24/25 T1|Plantilla oficial
-=== C23B|nc|PMQ S. Nervioso · Neurocirugía · 15 dic 2023 (Tipo 2)|NC dic 2023 T2|Dic 23 T2|Negrita y plantilla (borrosa)
-=== C23A|nc|PMQ S. Nervioso · Neurocirugía · 15 dic 2023 (Tipo 1)|NC dic 2023 T1|Dic 23 T1|Negrita y plantilla (borrosa)
-=== C22|nc|Examen Neurocirugía 2022-2023 (Tipo 1)|NC 2022-23|22/23|Respuesta en negrita · muchas preguntas reconstruidas
-=== C18|nc|Neurocirugía · Convocatoria de diciembre 2018 (Tipo 1)|NC dic 2018|Dic 18|Plantilla oficial · faltan las preguntas 14-36
-=== C18X|nc|PMQ Sistema Nervioso 2018 · Preguntas sueltas de Neurocirugía|NC 2018 sueltas|2018|Respuesta en negrita
+=== C24A|nc|Ordinaria 2024-25|Ord. 24-25|Tipo 1|Plantilla oficial
+=== C24B|nc|Ordinaria 2024-25|Ord. 24-25|Tipo 2|Plantilla oficial
+=== C23A|nc|Diciembre 2023|Dic 2023|Tipo 1|Respuesta en negrita y plantilla (borrosa)
+=== C23B|nc|Diciembre 2023|Dic 2023|Tipo 2|Respuesta en negrita y plantilla (borrosa)
+=== C22|nc|Curso 2022-23|2022-23|Tipo 1|Respuesta en negrita · muchas preguntas reconstruidas
+=== C18|nc|Diciembre 2018|Dic 2018|Tipo 1|Plantilla oficial · faltan las preguntas 14-36
+=== C18X|nc|2018|2018|Sueltas|Preguntas sueltas · respuesta en negrita
 
 ########## C18 ##########
 @@ C18
